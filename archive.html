@@ -173,8 +173,8 @@ footer {
 
 <div class="filter-bar">
   <label for="companyFilter">Company:</label>
-  <select id="companyFilter" onchange="filter()">
-    <option value="">All Companies</option>
+  <input type="search" id="companyFilter" list="companyList" placeholder="Type company or ticker…" oninput="filter()" autocomplete="off" style="background:var(--card-bg);color:var(--text);border:1px solid var(--border);padding:6px 12px;border-radius:6px;font-size:0.85em;min-width:200px">
+  <datalist id="companyList">
     <option value="4SI">4Sight Holdings (4SI)</option>
     <option value="ADH">ADvTECH (ADH)</option>
     <option value="AVI">AVI Limited (AVI)</option>
@@ -400,7 +400,7 @@ footer {
     <option value="EMH">eMedia Holdings Limited (EMH)</option>
     <option value="ENX">enX Group Limited (ENX)</option>
     <option value="IOC">iOCO Limited (IOC)</option>
-  </select>
+  </datalist>
   <label for="ratingFilter" style="margin-left:14px">Rating:</label>
   <select id="ratingFilter" onchange="filter()">
     <option value="">All Ratings</option>
@@ -9822,12 +9822,13 @@ footer {
 </div>
 <script>
 function filter() {
-  const ticker = document.getElementById('companyFilter').value;
+  const q = document.getElementById('companyFilter').value.trim().toLowerCase();
   const rating = document.getElementById('ratingFilter').value;
   let visible = 0, total = 0;
   document.querySelectorAll('.review').forEach(el => {
     total++;
-    const matchT = !ticker || el.getAttribute('data-t') === ticker;
+    const company = (el.getAttribute('data-t') + ' ' + (el.querySelector('.r-company')?.textContent||'')).toLowerCase();
+    const matchT = !q || company.includes(q);
     const matchR = !rating || el.getAttribute('data-r') === rating;
     if (matchT && matchR) {
       el.style.display = ''; visible++;
