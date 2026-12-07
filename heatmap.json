@@ -1,183 +1,183 @@
 {
- "generated": "2026-12-04T05:04:12Z",
+ "generated": "2026-12-07T05:02:18Z",
  "count": 123,
  "stocks": [
   {
    "ticker": "BHG",
    "company": "BHP Group Limited",
    "sector": "mining",
-   "market_cap": 3348345126912,
+   "market_cap": 3359120818176,
    "returns": {
-    "1d": 1.45,
-    "1w": 8.9,
-    "1m": -2.34,
-    "1y": 41.74
+    "1d": 0.32,
+    "1w": 4.29,
+    "1m": 0.13,
+    "1y": 39.3
    }
   },
   {
    "ticker": "ANH",
    "company": "Anheuser-Busch InBev SA/NV",
    "sector": "other",
-   "market_cap": 2676046430208,
+   "market_cap": 2681953583104,
    "returns": {
-    "1d": 1.93,
-    "1w": -1.78,
-    "1m": 0.32,
-    "1y": 27.53
+    "1d": 0.22,
+    "1w": -1.14,
+    "1m": -2.31,
+    "1y": 28.27
    }
   },
   {
    "ticker": "BTI",
    "company": "British American Tobacco p.l.c.",
    "sector": "retail",
-   "market_cap": 2240277381120,
+   "market_cap": 2285929758720,
    "returns": {
-    "1d": -0.25,
-    "1w": 0.68,
-    "1m": 2.84,
-    "1y": 7.14
+    "1d": 2.04,
+    "1w": 1.73,
+    "1m": 1.9,
+    "1y": 6.6
    }
   },
   {
    "ticker": "CFR",
    "company": "Compagnie Financi\u00e8re Richemont SA",
    "sector": "retail",
-   "market_cap": 2175049793536,
+   "market_cap": 2147745923072,
    "returns": {
-    "1d": 0.33,
-    "1w": 1.48,
-    "1m": 8.83,
-    "1y": 1.93
+    "1d": -1.26,
+    "1w": 1.27,
+    "1m": 4.64,
+    "1y": -1.24
    }
   },
   {
    "ticker": "GLN",
    "company": "Glencore plc",
    "sector": "mining",
-   "market_cap": 1289572188160,
+   "market_cap": 1281389756416,
    "returns": {
-    "1d": 0.95,
-    "1w": 10.63,
-    "1m": -3.77,
-    "1y": 36.48
+    "1d": -0.63,
+    "1w": 3.4,
+    "1m": -1.86,
+    "1y": 31.28
    }
   },
   {
    "ticker": "PRX",
    "company": "Prosus N.V.",
    "sector": "tech",
-   "market_cap": 1201045635072,
+   "market_cap": 1212678799360,
    "returns": {
-    "1d": -0.36,
-    "1w": 2.84,
-    "1m": -10.02,
-    "1y": -45.27
+    "1d": 0.97,
+    "1w": -2.23,
+    "1m": -17.78,
+    "1y": -45.51
    }
   },
   {
    "ticker": "AGL",
    "company": "Anglo American plc",
    "sector": "mining",
-   "market_cap": 858058194944,
+   "market_cap": 857179684864,
    "returns": {
-    "1d": 1.6,
-    "1w": 11.49,
-    "1m": -5.5,
-    "1y": 25.41
+    "1d": -0.1,
+    "1w": 5.58,
+    "1m": -4.19,
+    "1y": 21.51
    }
   },
   {
    "ticker": "ANG",
    "company": "AngloGold Ashanti plc",
    "sector": "mining",
-   "market_cap": 727444226048,
+   "market_cap": 719972401152,
    "returns": {
-    "1d": -0.38,
-    "1w": 8.15,
-    "1m": -0.38,
-    "1y": -1.9
+    "1d": -1.03,
+    "1w": 1.6,
+    "1m": 0.02,
+    "1y": -2.24
    }
   },
   {
    "ticker": "GFI",
    "company": "Gold Fields Limited",
    "sector": "mining",
-   "market_cap": 570622541824,
+   "market_cap": 552875261952,
    "returns": {
-    "1d": 0.95,
-    "1w": 13.1,
-    "1m": 8.93,
-    "1y": -9.5
+    "1d": -1.54,
+    "1w": 1.9,
+    "1m": 4.71,
+    "1y": -13.81
    }
   },
   {
    "ticker": "CPI",
    "company": "Capitec Limited",
    "sector": "financial",
-   "market_cap": 519509639168,
+   "market_cap": 517141561344,
    "returns": {
-    "1d": -2.34,
-    "1w": -1.14,
-    "1m": -1.79,
-    "1y": 16.81
+    "1d": -0.46,
+    "1w": -4.88,
+    "1m": -9.12,
+    "1y": 13.65
    }
   },
   {
    "ticker": "FSR",
    "company": "FirstRand Limited",
    "sector": "financial",
-   "market_cap": 495414804480,
+   "market_cap": 493023363072,
    "returns": {
-    "1d": -0.43,
-    "1w": 1.43,
-    "1m": -2.07,
-    "1y": 11.04
-   }
-  },
-  {
-   "ticker": "SBK",
-   "company": "Standard Bank Group Limited",
-   "sector": "financial",
-   "market_cap": 474386137088,
-   "returns": {
-    "1d": -0.37,
-    "1w": 1.26,
-    "1m": -1.99,
-    "1y": 10.52
+    "1d": -0.48,
+    "1w": -0.98,
+    "1m": -9.01,
+    "1y": 8.11
    }
   },
   {
    "ticker": "NPN",
    "company": "Naspers Limited",
    "sector": "tech",
-   "market_cap": 470832513024,
+   "market_cap": 475433664512,
    "returns": {
-    "1d": 1.19,
-    "1w": 7.95,
-    "1m": -5.08,
-    "1y": -40.02
+    "1d": 0.98,
+    "1w": 0.49,
+    "1m": -15.97,
+    "1y": -40.14
+   }
+  },
+  {
+   "ticker": "SBK",
+   "company": "Standard Bank Group Limited",
+   "sector": "financial",
+   "market_cap": 473574703104,
+   "returns": {
+    "1d": -0.17,
+    "1w": -0.31,
+    "1m": -6.83,
+    "1y": 11.0
    }
   },
   {
    "ticker": "MTN",
    "company": "MTN Group Limited",
    "sector": "telecoms",
-   "market_cap": 424494170112,
+   "market_cap": 422160465920,
    "returns": {
-    "1d": 2.36,
-    "1w": 4.21,
-    "1m": 10.59,
-    "1y": 45.37
+    "1d": -0.55,
+    "1w": 1.48,
+    "1m": 6.4,
+    "1y": 48.7
    }
   },
   {
    "ticker": "CHB",
    "company": "Coca-Cola HBC AG",
    "sector": "other",
-   "market_cap": 385287913472,
+   "market_cap": 396282167296,
    "returns": {
-    "1d": 1.72,
-    "1w": null,
+    "1d": 2.68,
+    "1w": 4.15,
     "1m": null,
     "1y": null
    }
@@ -186,156 +186,168 @@
    "ticker": "VOD",
    "company": "Vodacom Group Limited",
    "sector": "telecoms",
-   "market_cap": 346365067264,
+   "market_cap": 348161572864,
    "returns": {
-    "1d": -0.57,
-    "1w": -0.24,
-    "1m": 11.72,
-    "1y": 33.37
+    "1d": 0.52,
+    "1w": -0.12,
+    "1m": 8.01,
+    "1y": 34.27
    }
   },
   {
    "ticker": "VAL",
    "company": "Valterra Platinum Limited",
    "sector": "other",
-   "market_cap": 317788717056,
+   "market_cap": 320386170880,
    "returns": {
-    "1d": 3.17,
-    "1w": 12.69,
-    "1m": 3.62,
-    "1y": 2.97
+    "1d": 0.82,
+    "1w": 5.13,
+    "1m": 3.59,
+    "1y": -2.23
    }
   },
   {
    "ticker": "S32",
    "company": "South32 Limited",
    "sector": "mining",
-   "market_cap": 229774065664,
+   "market_cap": 226339274752,
    "returns": {
-    "1d": 1.96,
-    "1w": 8.86,
-    "1m": 0.35,
-    "1y": 43.4
+    "1d": -1.49,
+    "1w": 2.59,
+    "1m": -2.61,
+    "1y": 36.58
    }
   },
   {
    "ticker": "DSY",
    "company": "Discovery Limited",
    "sector": "financial",
-   "market_cap": 196297932800,
+   "market_cap": 196347412480,
    "returns": {
-    "1d": 0.87,
-    "1w": 11.26,
-    "1m": 7.91,
-    "1y": 36.15
+    "1d": -0.14,
+    "1w": 7.42,
+    "1m": 5.52,
+    "1y": 31.53
    }
   },
   {
    "ticker": "SHP",
    "company": "Shoprite Holdings Ltd",
    "sector": "retail",
-   "market_cap": 185748717568,
+   "market_cap": 189274619904,
    "returns": {
-    "1d": 0.49,
-    "1w": 0.33,
-    "1m": 2.21,
-    "1y": 25.66
+    "1d": 1.9,
+    "1w": 0.57,
+    "1m": 2.09,
+    "1y": 27.93
    }
   },
   {
    "ticker": "ABG",
    "company": "Absa Group Limited",
    "sector": "financial",
-   "market_cap": 180292911104,
+   "market_cap": 181485371392,
    "returns": {
-    "1d": -0.08,
-    "1w": 1.82,
-    "1m": -1.39,
-    "1y": 5.04
+    "1d": 0.66,
+    "1w": 0.55,
+    "1m": -5.22,
+    "1y": 3.83
    }
   },
   {
    "ticker": "IMP",
    "company": "Impala Platinum Holdings Limited",
    "sector": "mining",
-   "market_cap": 166058885120,
+   "market_cap": 168868265984,
    "returns": {
-    "1d": 3.36,
-    "1w": 15.15,
-    "1m": 5.93,
-    "1y": -9.81
+    "1d": 1.69,
+    "1w": 4.46,
+    "1m": 4.37,
+    "1y": -15.41
    }
   },
   {
    "ticker": "SLM",
    "company": "Sanlam Limited",
    "sector": "financial",
-   "market_cap": 165215944704,
+   "market_cap": 165195055104,
    "returns": {
-    "1d": 0.68,
-    "1w": 4.78,
-    "1m": -7.1,
-    "1y": -12.61
+    "1d": -0.01,
+    "1w": 1.32,
+    "1m": -11.36,
+    "1y": -14.49
    }
   },
   {
    "ticker": "BID",
    "company": "Bid Corporation Limited",
    "sector": "retail",
-   "market_cap": 161617149952,
+   "market_cap": 162776989696,
    "returns": {
-    "1d": 0.6,
-    "1w": 0.03,
-    "1m": 3.37,
-    "1y": 18.77
+    "1d": 0.72,
+    "1w": -0.54,
+    "1m": 3.74,
+    "1y": 19.16
    }
   },
   {
    "ticker": "HAR",
    "company": "Harmony Gold Mining Company Limited",
    "sector": "mining",
-   "market_cap": 159222628352,
+   "market_cap": 159454625792,
    "returns": {
-    "1d": 1.6,
-    "1w": 7.87,
-    "1m": -3.11,
-    "1y": -24.6
+    "1d": 0.15,
+    "1w": 1.03,
+    "1m": -6.94,
+    "1y": -24.94
    }
   },
   {
    "ticker": "OUT",
    "company": "OUTsurance Group Limited",
    "sector": "financial",
-   "market_cap": 143465021440,
+   "market_cap": 144610623488,
    "returns": {
-    "1d": 0.0,
-    "1w": 2.3,
-    "1m": 6.5,
-    "1y": 30.18
+    "1d": 0.8,
+    "1w": 0.44,
+    "1m": 3.96,
+    "1y": 28.22
    }
   },
   {
    "ticker": "SOL",
    "company": "Sasol Limited",
    "sector": "energy",
-   "market_cap": 135476912128,
+   "market_cap": 137951313920,
    "returns": {
-    "1d": 2.46,
-    "1w": 4.89,
-    "1m": -22.0,
-    "1y": 87.88
+    "1d": 1.83,
+    "1w": 2.48,
+    "1m": -15.33,
+    "1y": 92.42
    }
   },
   {
    "ticker": "NED",
    "company": "Nedbank Group Limited",
    "sector": "financial",
-   "market_cap": 133993480192,
+   "market_cap": 133187616768,
    "returns": {
-    "1d": -0.11,
-    "1w": 1.86,
-    "1m": -5.08,
-    "1y": 5.08
+    "1d": -0.6,
+    "1w": -0.82,
+    "1m": -11.58,
+    "1y": 5.01
+   }
+  },
+  {
+   "ticker": "REM",
+   "company": "Remgro Limited",
+   "sector": "financial",
+   "market_cap": 116756512768,
+   "returns": {
+    "1d": 1.59,
+    "1w": -0.21,
+    "1m": 0.06,
+    "1y": 19.43
    }
   },
   {
@@ -351,879 +363,867 @@
    }
   },
   {
-   "ticker": "REM",
-   "company": "Remgro Limited",
-   "sector": "financial",
-   "market_cap": 114924879872,
-   "returns": {
-    "1d": -0.45,
-    "1w": 1.01,
-    "1m": 0.87,
-    "1y": 21.44
-   }
-  },
-  {
    "ticker": "SSW",
    "company": "Sibanye Stillwater Limited",
    "sector": "mining",
-   "market_cap": 107420024832,
+   "market_cap": 106599161856,
    "returns": {
-    "1d": 4.04,
-    "1w": 16.62,
-    "1m": 0.97,
-    "1y": -29.17
+    "1d": -0.76,
+    "1w": 4.9,
+    "1m": -1.93,
+    "1y": -33.9
    }
   },
   {
    "ticker": "NRP",
    "company": "NEPI Rockcastle N.V.",
    "sector": "property",
-   "market_cap": 105741213696,
+   "market_cap": 105677553664,
    "returns": {
-    "1d": 0.15,
-    "1w": 2.08,
-    "1m": 4.04,
-    "1y": 2.65
+    "1d": -0.06,
+    "1w": 0.45,
+    "1m": 3.09,
+    "1y": 2.48
    }
   },
   {
    "ticker": "NPH",
    "company": "Northam Platinum Holdings Limited",
    "sector": "mining",
-   "market_cap": 99982409728,
+   "market_cap": 101817180160,
    "returns": {
-    "1d": 5.89,
-    "1w": 14.12,
-    "1m": 6.7,
-    "1y": -12.24
+    "1d": 1.84,
+    "1w": 7.69,
+    "1m": 3.38,
+    "1y": -17.79
    }
   },
   {
    "ticker": "BVT",
    "company": "The Bidvest Group Limited",
    "sector": "industrial",
-   "market_cap": 84064436224,
+   "market_cap": 84122214400,
    "returns": {
-    "1d": 0.02,
-    "1w": 1.13,
-    "1m": 3.97,
-    "1y": 7.21
+    "1d": 0.07,
+    "1w": -0.25,
+    "1m": -1.71,
+    "1y": 8.71
    }
   },
   {
    "ticker": "RNI",
    "company": "Reinet Investments S.C.A.",
    "sector": "other",
-   "market_cap": 82906431488,
+   "market_cap": 82632343552,
    "returns": {
-    "1d": -0.01,
-    "1w": 3.9,
-    "1m": 5.47,
-    "1y": -16.94
+    "1d": -0.33,
+    "1w": -0.18,
+    "1m": 5.69,
+    "1y": -17.02
    }
   },
   {
    "ticker": "INP",
    "company": "Investec Group",
    "sector": "other",
-   "market_cap": 81836163072,
+   "market_cap": 82068013056,
    "returns": {
-    "1d": 1.29,
-    "1w": 4.11,
-    "1m": -1.62,
-    "1y": 8.31
+    "1d": 0.28,
+    "1w": 1.21,
+    "1m": -4.96,
+    "1y": 9.11
    }
   },
   {
    "ticker": "APN",
    "company": "Aspen Pharmacare Holdings Limited",
    "sector": "healthcare",
-   "market_cap": 80229916672,
+   "market_cap": 81496236032,
    "returns": {
-    "1d": 2.06,
-    "1w": 7.75,
-    "1m": 17.94,
-    "1y": 103.44
+    "1d": 1.58,
+    "1w": 5.34,
+    "1m": 16.65,
+    "1y": 110.17
    }
   },
   {
    "ticker": "MNP",
    "company": "Mondi plc",
    "sector": "other",
-   "market_cap": 77955096576,
+   "market_cap": 77364428800,
    "returns": {
-    "1d": -0.11,
-    "1w": -1.81,
-    "1m": 3.55,
-    "1y": -10.88
+    "1d": -0.76,
+    "1w": -2.92,
+    "1m": -0.56,
+    "1y": -10.08
    }
   },
   {
    "ticker": "KIO",
    "company": "Kumba Iron Ore Limited",
    "sector": "mining",
-   "market_cap": 72291835904,
+   "market_cap": 71238467584,
    "returns": {
-    "1d": -0.07,
-    "1w": 7.57,
-    "1m": -2.1,
-    "1y": -35.01
+    "1d": -1.46,
+    "1w": 6.56,
+    "1m": -0.02,
+    "1y": -33.87
    }
   },
   {
    "ticker": "PPH",
    "company": "Pepkor Holdings Limited",
    "sector": "other",
-   "market_cap": 69107752960,
+   "market_cap": 69439651840,
    "returns": {
-    "1d": 0.63,
-    "1w": 3.24,
-    "1m": 3.19,
-    "1y": -26.99
-   }
-  },
-  {
-   "ticker": "SHC",
-   "company": "Shaftesbury Capital PLC",
-   "sector": "other",
-   "market_cap": 62578814976,
-   "returns": {
-    "1d": 0.23,
-    "1w": -0.58,
-    "1m": 1.22,
-    "1y": 10327.61
+    "1d": 0.48,
+    "1w": -1.0,
+    "1m": -2.99,
+    "1y": -27.6
    }
   },
   {
    "ticker": "OMU",
    "company": "Old Mutual Limited",
    "sector": "financial",
-   "market_cap": 61852971008,
+   "market_cap": 62620581888,
    "returns": {
-    "1d": 0.98,
-    "1w": 9.72,
-    "1m": 8.03,
-    "1y": 11.06
+    "1d": 1.24,
+    "1w": 9.46,
+    "1m": 3.96,
+    "1y": 11.83
+   }
+  },
+  {
+   "ticker": "SHC",
+   "company": "Shaftesbury Capital PLC",
+   "sector": "other",
+   "market_cap": 61517537280,
+   "returns": {
+    "1d": -1.7,
+    "1w": -1.09,
+    "1m": 2.47,
+    "1y": 10282.95
    }
   },
   {
    "ticker": "QLT",
    "company": "Quilter plc",
    "sector": "financial",
-   "market_cap": 57162977280,
+   "market_cap": 58003419136,
    "returns": {
-    "1d": 0.3,
-    "1w": 1.78,
-    "1m": 4.68,
-    "1y": 3.78
+    "1d": 1.47,
+    "1w": 0.76,
+    "1m": 3.01,
+    "1y": 4.27
    }
   },
   {
    "ticker": "PHP",
    "company": "Primary Health Properties Plc",
    "sector": "other",
-   "market_cap": 56441249792,
+   "market_cap": 56960253952,
    "returns": {
-    "1d": -1.4,
-    "1w": -1.98,
-    "1m": 1.3,
-    "1y": 3.32
-   }
-  },
-  {
-   "ticker": "CNP",
-   "company": "Canal+ SA",
-   "sector": "media",
-   "market_cap": 53923737600,
-   "returns": {
-    "1d": 0.91,
-    "1w": 25.25,
-    "1m": 8.82,
-    "1y": null
+    "1d": 0.92,
+    "1w": -0.81,
+    "1m": 2.91,
+    "1y": -1.48
    }
   },
   {
    "ticker": "SNT",
    "company": "Santam Ltd",
    "sector": "financial",
-   "market_cap": 53853458432,
+   "market_cap": 54063194112,
    "returns": {
-    "1d": -0.4,
-    "1w": 0.36,
-    "1m": 1.23,
-    "1y": 16.77
+    "1d": 0.39,
+    "1w": -0.01,
+    "1m": 1.81,
+    "1y": 18.68
    }
   },
   {
    "ticker": "GRT",
    "company": "Growthpoint Properties Limited",
    "sector": "property",
-   "market_cap": 52318797824,
+   "market_cap": 52149485568,
    "returns": {
     "1d": -0.32,
-    "1w": 0.65,
-    "1m": -2.19,
-    "1y": -10.76
+    "1w": -2.22,
+    "1m": -5.81,
+    "1y": -10.88
+   }
+  },
+  {
+   "ticker": "CNP",
+   "company": "Canal+ SA",
+   "sector": "media",
+   "market_cap": 51159179264,
+   "returns": {
+    "1d": -5.13,
+    "1w": -5.45,
+    "1m": -4.57,
+    "1y": null
    }
   },
   {
    "ticker": "CLS",
    "company": "Clicks Group Limited",
    "sector": "retail",
-   "market_cap": 49052569600,
+   "market_cap": 49314480128,
    "returns": {
-    "1d": 1.74,
-    "1w": 2.83,
-    "1m": -1.78,
-    "1y": -39.83
+    "1d": 0.53,
+    "1w": 2.19,
+    "1m": -8.11,
+    "1y": -38.68
    }
   },
   {
    "ticker": "PAN",
    "company": "Pan African Resources PLC",
    "sector": "mining",
-   "market_cap": 47881388032,
+   "market_cap": 47753588736,
    "returns": {
-    "1d": -1.73,
-    "1w": 3.8,
-    "1m": -6.28,
-    "1y": 2.17
+    "1d": -0.27,
+    "1w": -3.61,
+    "1m": -10.25,
+    "1y": -4.6
    }
   },
   {
    "ticker": "MTM",
    "company": "Momentum Group Limited",
    "sector": "other",
-   "market_cap": 47031463936,
+   "market_cap": 47688433664,
    "returns": {
-    "1d": 0.08,
-    "1w": 5.72,
-    "1m": -4.09,
-    "1y": 3.58
+    "1d": 1.4,
+    "1w": 0.24,
+    "1m": -10.32,
+    "1y": 3.7
    }
   },
   {
    "ticker": "HMN",
    "company": "Hammerson Plc",
    "sector": "other",
-   "market_cap": 45067755520,
+   "market_cap": 44723589120,
    "returns": {
-    "1d": -0.27,
-    "1w": -1.3,
-    "1m": -4.01,
-    "1y": 6.28
-   }
-  },
-  {
-   "ticker": "EXX",
-   "company": "Exxaro Resources Limited",
-   "sector": "mining",
-   "market_cap": 44737781760,
-   "returns": {
-    "1d": 0.22,
-    "1w": 7.23,
-    "1m": -3.19,
-    "1y": 3.34
-   }
-  },
-  {
-   "ticker": "VKE",
-   "company": "Vukile Property Fund Limited",
-   "sector": "property",
-   "market_cap": 44733435904,
-   "returns": {
-    "1d": 0.97,
-    "1w": 2.85,
-    "1m": -1.89,
-    "1y": 1.55
+    "1d": -0.76,
+    "1w": -3.0,
+    "1m": -3.56,
+    "1y": 5.08
    }
   },
   {
    "ticker": "TBS",
    "company": "Tiger Brands Limited",
    "sector": "other",
-   "market_cap": 44194676736,
+   "market_cap": 44470976512,
    "returns": {
-    "1d": 0.23,
-    "1w": 9.97,
-    "1m": 10.48,
-    "1y": -16.94
+    "1d": 0.63,
+    "1w": -0.07,
+    "1m": 12.45,
+    "1y": -15.26
+   }
+  },
+  {
+   "ticker": "VKE",
+   "company": "Vukile Property Fund Limited",
+   "sector": "property",
+   "market_cap": 44411101184,
+   "returns": {
+    "1d": -0.72,
+    "1w": 0.61,
+    "1m": -3.39,
+    "1y": 3.08
+   }
+  },
+  {
+   "ticker": "EXX",
+   "company": "Exxaro Resources Limited",
+   "sector": "mining",
+   "market_cap": 44311642112,
+   "returns": {
+    "1d": -0.95,
+    "1w": 5.71,
+    "1m": 1.98,
+    "1y": 8.0
    }
   },
   {
    "ticker": "MRP",
    "company": "Mr Price Group Limited",
    "sector": "other",
-   "market_cap": 42852786176,
+   "market_cap": 43650023424,
    "returns": {
-    "1d": 0.3,
-    "1w": 1.52,
-    "1m": -4.98,
-    "1y": -20.05
+    "1d": 1.86,
+    "1w": -0.95,
+    "1m": -9.55,
+    "1y": -19.98
    }
   },
   {
    "ticker": "RDF",
    "company": "Redefine Properties Limited",
    "sector": "property",
-   "market_cap": 40890941440,
+   "market_cap": 40611823616,
    "returns": {
-    "1d": 0.0,
-    "1w": 0.85,
-    "1m": -8.1,
-    "1y": 0.0
-   }
-  },
-  {
-   "ticker": "FTA",
-   "company": "Fairvest Limited",
-   "sector": "property",
-   "market_cap": 40802365440,
-   "returns": {
-    "1d": 0.0,
-    "1w": 1.84,
-    "1m": -1.78,
-    "1y": 4.59
+    "1d": -0.68,
+    "1w": -2.18,
+    "1m": -11.95,
+    "1y": 0.34
    }
   },
   {
    "ticker": "KST",
    "company": "PSG Financial Services Limited",
    "sector": "financial",
-   "market_cap": 39251501056,
+   "market_cap": 39474237440,
    "returns": {
-    "1d": -1.66,
-    "1w": 2.89,
-    "1m": 2.39,
-    "1y": 22.4
+    "1d": 0.57,
+    "1w": 2.67,
+    "1m": 3.2,
+    "1y": 23.36
    }
   },
   {
    "ticker": "BOX",
    "company": "Boxer Retail Limited",
    "sector": "other",
-   "market_cap": 38640730112,
+   "market_cap": 39227834368,
    "returns": {
-    "1d": -1.54,
-    "1w": -0.9,
-    "1m": -2.06,
-    "1y": 18.06
+    "1d": 1.52,
+    "1w": -1.58,
+    "1m": 1.21,
+    "1y": 21.79
+   }
+  },
+  {
+   "ticker": "FTA",
+   "company": "Fairvest Limited",
+   "sector": "property",
+   "market_cap": 37997862912,
+   "returns": {
+    "1d": -6.87,
+    "1w": -5.16,
+    "1m": -8.53,
+    "1y": -2.59
    }
   },
   {
    "ticker": "INL",
    "company": "Investec Group",
    "sector": "financial",
-   "market_cap": 35243982848,
+   "market_cap": 35477700608,
    "returns": {
-    "1d": 1.53,
-    "1w": 4.53,
-    "1m": -2.51,
-    "1y": 5.99
+    "1d": 0.66,
+    "1w": 0.57,
+    "1m": -6.61,
+    "1y": 7.44
    }
   },
   {
    "ticker": "SRE",
    "company": "Sirius Real Estate Limited",
    "sector": "property",
-   "market_cap": 34990465024,
+   "market_cap": 35212124160,
    "returns": {
-    "1d": 0.55,
-    "1w": 2.33,
-    "1m": -0.77,
-    "1y": -2.27
-   }
-  },
-  {
-   "ticker": "KRO",
-   "company": "Karooooo Ltd.",
-   "sector": "other",
-   "market_cap": 34475376640,
-   "returns": {
-    "1d": 1.29,
-    "1w": 0.07,
-    "1m": 0.33,
-    "1y": 36.35
+    "1d": 0.63,
+    "1w": 1.55,
+    "1m": -0.49,
+    "1y": 0.95
    }
   },
   {
    "ticker": "N91",
    "company": "Ninety One Group",
    "sector": "other",
-   "market_cap": 34336886784,
+   "market_cap": 35011837952,
    "returns": {
-    "1d": -1.75,
-    "1w": -0.19,
-    "1m": -17.72,
-    "1y": -24.09
-   }
-  },
-  {
-   "ticker": "DRD",
-   "company": "DRDGOLD Limited",
-   "sector": "mining",
-   "market_cap": 33803317248,
-   "returns": {
-    "1d": 0.72,
-    "1w": 7.56,
-    "1m": -4.43,
-    "1y": -23.59
+    "1d": 1.97,
+    "1w": -3.64,
+    "1m": -18.91,
+    "1y": -24.19
    }
   },
   {
    "ticker": "TKG",
    "company": "Telkom SA SOC Ltd",
    "sector": "telecoms",
-   "market_cap": 33767618560,
+   "market_cap": 34419752960,
    "returns": {
-    "1d": 3.27,
-    "1w": 2.18,
-    "1m": 16.36,
-    "1y": 38.01
+    "1d": 1.93,
+    "1w": 2.93,
+    "1m": 13.93,
+    "1y": 42.62
+   }
+  },
+  {
+   "ticker": "DRD",
+   "company": "DRDGOLD Limited",
+   "sector": "mining",
+   "market_cap": 33751191552,
+   "returns": {
+    "1d": -0.15,
+    "1w": 2.64,
+    "1m": -3.45,
+    "1y": -24.88
+   }
+  },
+  {
+   "ticker": "KRO",
+   "company": "Karooooo Ltd.",
+   "sector": "other",
+   "market_cap": 33364762624,
+   "returns": {
+    "1d": -3.22,
+    "1w": 4.35,
+    "1m": -1.82,
+    "1y": 34.7
    }
   },
   {
    "ticker": "PMR",
    "company": "Premier Group Limited",
    "sector": "retail",
-   "market_cap": 32423475200,
+   "market_cap": 32991584256,
    "returns": {
-    "1d": -0.16,
-    "1w": 2.41,
-    "1m": 16.58,
-    "1y": 18.16
-   }
-  },
-  {
-   "ticker": "FFB",
-   "company": "Fortress Real Estate Investments Limited",
-   "sector": "property",
-   "market_cap": 32420163584,
-   "returns": {
-    "1d": 1.24,
-    "1w": 1.7,
-    "1m": -0.36,
-    "1y": -5.28
+    "1d": 1.75,
+    "1w": 1.81,
+    "1m": 10.49,
+    "1y": 19.38
    }
   },
   {
    "ticker": "NY1",
    "company": "Ninety One Group",
    "sector": "other",
-   "market_cap": 31836715008,
+   "market_cap": 32190349312,
    "returns": {
-    "1d": -3.44,
-    "1w": -3.49,
-    "1m": -20.05,
-    "1y": -27.84
+    "1d": 1.11,
+    "1w": -5.1,
+    "1m": -20.94,
+    "1y": -27.88
    }
   },
   {
    "ticker": "WHL",
    "company": "Woolworths Holdings Limited",
    "sector": "retail",
-   "market_cap": 31744749568,
+   "market_cap": 32183164928,
    "returns": {
-    "1d": 0.47,
-    "1w": -1.35,
-    "1m": -8.9,
-    "1y": -35.47
+    "1d": 1.38,
+    "1w": -3.05,
+    "1m": -13.07,
+    "1y": -35.42
+   }
+  },
+  {
+   "ticker": "FFB",
+   "company": "Fortress Real Estate Investments Limited",
+   "sector": "property",
+   "market_cap": 31975874560,
+   "returns": {
+    "1d": -1.37,
+    "1w": 0.95,
+    "1m": -1.33,
+    "1y": -3.28
    }
   },
   {
    "ticker": "ADH",
    "company": "ADvTECH Limited",
    "sector": "education",
-   "market_cap": 30452799488,
+   "market_cap": 31040104448,
    "returns": {
-    "1d": -0.68,
-    "1w": 2.22,
-    "1m": 9.47,
-    "1y": 49.2
+    "1d": 1.93,
+    "1w": 2.64,
+    "1m": 13.77,
+    "1y": 55.49
    }
   },
   {
    "ticker": "ARI",
    "company": "African Rainbow Minerals Limited",
    "sector": "mining",
-   "market_cap": 28825597952,
+   "market_cap": 28733048832,
    "returns": {
-    "1d": 1.16,
-    "1w": 9.21,
-    "1m": 1.7,
-    "1y": -15.17
+    "1d": -0.32,
+    "1w": 2.05,
+    "1m": -1.69,
+    "1y": -19.3
    }
   },
   {
    "ticker": "AVI",
    "company": "AVI Limited",
    "sector": "retail",
-   "market_cap": 28321540096,
+   "market_cap": 28559646720,
    "returns": {
-    "1d": 0.41,
-    "1w": 1.98,
-    "1m": 2.55,
-    "1y": -17.68
+    "1d": 0.84,
+    "1w": -0.98,
+    "1m": 1.22,
+    "1y": -17.82
    }
   },
   {
    "ticker": "RES",
    "company": "Resilient REIT Limited",
    "sector": "property",
-   "market_cap": 24438681600,
+   "market_cap": 24388638720,
    "returns": {
-    "1d": 0.42,
-    "1w": 0.96,
-    "1m": -6.56,
-    "1y": -4.56
+    "1d": -0.2,
+    "1w": -0.73,
+    "1m": -6.88,
+    "1y": -3.75
    }
   },
   {
    "ticker": "HYP",
    "company": "Hyprop Investments Limited",
    "sector": "property",
-   "market_cap": 23101384704,
+   "market_cap": 22963179520,
    "returns": {
-    "1d": 0.51,
-    "1w": -0.81,
-    "1m": -8.37,
-    "1y": -3.27
-   }
-  },
-  {
-   "ticker": "NTC",
-   "company": "Netcare Limited",
-   "sector": "healthcare",
-   "market_cap": 21546465280,
-   "returns": {
-    "1d": -1.06,
-    "1w": -1.84,
-    "1m": 3.31,
-    "1y": 22.22
-   }
-  },
-  {
-   "ticker": "BYI",
-   "company": "Bytes Technology Group plc",
-   "sector": "tech",
-   "market_cap": 21371183104,
-   "returns": {
-    "1d": 0.13,
-    "1w": -1.07,
-    "1m": -6.42,
-    "1y": 19.61
+    "1d": -0.6,
+    "1w": -2.54,
+    "1m": -8.69,
+    "1y": -2.44
    }
   },
   {
    "ticker": "DTC",
    "company": "Datatec Limited",
    "sector": "tech",
-   "market_cap": 20826509312,
+   "market_cap": 22386188288,
    "returns": {
-    "1d": -2.44,
-    "1w": 2.86,
-    "1m": 2.29,
-    "1y": -23.97
+    "1d": 2.95,
+    "1w": 4.95,
+    "1m": 12.89,
+    "1y": -18.17
    }
   },
   {
-   "ticker": "APH",
-   "company": "Alphamin Resources Corp.",
-   "sector": "other",
-   "market_cap": 19326853120,
+   "ticker": "BYI",
+   "company": "Bytes Technology Group plc",
+   "sector": "tech",
+   "market_cap": 22100975616,
    "returns": {
-    "1d": -3.58,
-    "1w": 3.32,
-    "1m": -9.68,
-    "1y": 7.86
+    "1d": 3.41,
+    "1w": 1.98,
+    "1m": -3.77,
+    "1y": 23.28
    }
   },
   {
-   "ticker": "OMN",
-   "company": "Omnia Holdings Limited",
-   "sector": "industrial",
-   "market_cap": 19321149440,
+   "ticker": "NTC",
+   "company": "Netcare Limited",
+   "sector": "healthcare",
+   "market_cap": 21569277952,
    "returns": {
-    "1d": -0.03,
-    "1w": 0.25,
-    "1m": 0.04,
-    "1y": 60.31
+    "1d": 0.11,
+    "1w": 0.96,
+    "1m": 0.21,
+    "1y": 27.34
    }
   },
   {
    "ticker": "PIK",
    "company": "Pick n Pay Stores Limited",
    "sector": "retail",
-   "market_cap": 19248187392,
+   "market_cap": 19887099904,
    "returns": {
-    "1d": 0.38,
-    "1w": -0.19,
-    "1m": 7.32,
-    "1y": 1.44
-   }
-  },
-  {
-   "ticker": "GND",
-   "company": "Grindrod Limited",
-   "sector": "industrial",
-   "market_cap": 19066513408,
-   "returns": {
-    "1d": 4.24,
-    "1w": 8.98,
-    "1m": 2.77,
-    "1y": 68.56
+    "1d": 3.32,
+    "1w": 1.39,
+    "1m": 7.04,
+    "1y": 4.92
    }
   },
   {
    "ticker": "DCP",
    "company": "Dis-Chem Pharmacies Limited",
    "sector": "healthcare",
-   "market_cap": 19014195200,
+   "market_cap": 19450810368,
    "returns": {
-    "1d": -0.79,
-    "1w": -0.79,
-    "1m": -9.21,
-    "1y": -35.43
+    "1d": 2.3,
+    "1w": -1.43,
+    "1m": -9.84,
+    "1y": -33.61
    }
   },
   {
-   "ticker": "LTE",
-   "company": "Lighthouse Properties p.l.c.",
-   "sector": "other",
-   "market_cap": 17990676480,
+   "ticker": "GND",
+   "company": "Grindrod Limited",
+   "sector": "industrial",
+   "market_cap": 19380283392,
    "returns": {
-    "1d": 0.71,
-    "1w": 4.44,
-    "1m": 3.29,
-    "1y": 3.8
+    "1d": 1.65,
+    "1w": 5.33,
+    "1m": 4.12,
+    "1y": 73.42
+   }
+  },
+  {
+   "ticker": "OMN",
+   "company": "Omnia Holdings Limited",
+   "sector": "industrial",
+   "market_cap": 19360727040,
+   "returns": {
+    "1d": 0.2,
+    "1w": 0.11,
+    "1m": -0.41,
+    "1y": 59.54
+   }
+  },
+  {
+   "ticker": "APH",
+   "company": "Alphamin Resources Corp.",
+   "sector": "other",
+   "market_cap": 19223775232,
+   "returns": {
+    "1d": -0.53,
+    "1w": 4.34,
+    "1m": -3.68,
+    "1y": 12.6
    }
   },
   {
    "ticker": "LHC",
    "company": "Life Healthcare Group Holdings Limited",
    "sector": "other",
-   "market_cap": 17459091456,
+   "market_cap": 18285725696,
    "returns": {
-    "1d": 0.73,
-    "1w": 2.05,
-    "1m": -1.74,
-    "1y": 16.25
+    "1d": 4.73,
+    "1w": 3.55,
+    "1m": -0.77,
+    "1y": 14.96
+   }
+  },
+  {
+   "ticker": "LTE",
+   "company": "Lighthouse Properties p.l.c.",
+   "sector": "other",
+   "market_cap": 17780013056,
+   "returns": {
+    "1d": -1.17,
+    "1w": 2.93,
+    "1m": 2.93,
+    "1y": -0.24
    }
   },
   {
    "ticker": "OPA",
    "company": "Optasia Limited",
    "sector": "tech",
-   "market_cap": 17389670400,
+   "market_cap": 17352620032,
    "returns": {
-    "1d": -1.26,
-    "1w": 1.88,
-    "1m": -7.98,
-    "1y": 7247.26
+    "1d": -0.21,
+    "1w": -0.07,
+    "1m": -17.79,
+    "1y": 7314.25
    }
   },
   {
    "ticker": "MTH",
    "company": "Motus Holdings Limited",
    "sector": "industrial",
-   "market_cap": 17051635712,
+   "market_cap": 17090862080,
    "returns": {
-    "1d": -0.06,
-    "1w": -1.15,
-    "1m": -6.12,
-    "1y": -9.76
+    "1d": 0.23,
+    "1w": -1.62,
+    "1m": -8.17,
+    "1y": -7.55
    }
   },
   {
    "ticker": "FTB",
    "company": "Fairvest Limited",
    "sector": "other",
-   "market_cap": 16744991744,
+   "market_cap": 16813807616,
    "returns": {
-    "1d": 1.14,
-    "1w": 3.66,
-    "1m": 0.0,
-    "1y": 6.31
+    "1d": 0.41,
+    "1w": 7.01,
+    "1m": 1.52,
+    "1y": 10.56
    }
   },
   {
    "ticker": "TGA",
    "company": "Thungela Resources Limited",
    "sector": "mining",
-   "market_cap": 16479381504,
+   "market_cap": 16586142720,
    "returns": {
-    "1d": 0.41,
-    "1w": 9.91,
-    "1m": -0.23,
-    "1y": 58.17
+    "1d": 0.65,
+    "1w": 5.25,
+    "1m": 6.34,
+    "1y": 56.04
    }
   },
   {
    "ticker": "TRU",
    "company": "Truworths International Limited",
    "sector": "retail",
-   "market_cap": 15789149184,
+   "market_cap": 15879228416,
    "returns": {
-    "1d": 0.73,
-    "1w": -0.62,
-    "1m": -4.82,
-    "1y": -19.73
-   }
-  },
-  {
-   "ticker": "EQU",
-   "company": "Equites Property Fund Limited",
-   "sector": "other",
-   "market_cap": 14870030336,
-   "returns": {
-    "1d": 0.47,
-    "1w": 1.13,
-    "1m": -7.19,
-    "1y": -6.27
+    "1d": 0.57,
+    "1w": -4.03,
+    "1m": -9.82,
+    "1y": -19.45
    }
   },
   {
    "ticker": "TFG",
    "company": "The Foschini Group Limited",
    "sector": "retail",
-   "market_cap": 14771762176,
+   "market_cap": 14888422400,
    "returns": {
-    "1d": 2.0,
-    "1w": -0.82,
-    "1m": -3.78,
-    "1y": -43.06
+    "1d": 0.79,
+    "1w": -5.26,
+    "1m": -8.15,
+    "1y": -42.83
+   }
+  },
+  {
+   "ticker": "EQU",
+   "company": "Equites Property Fund Limited",
+   "sector": "other",
+   "market_cap": 14765126656,
+   "returns": {
+    "1d": -0.71,
+    "1w": -1.97,
+    "1m": -4.2,
+    "1y": -6.01
    }
   },
   {
    "ticker": "SSU",
    "company": "Southern Sun Limited",
    "sector": "retail",
-   "market_cap": 13967699968,
+   "market_cap": 13823837184,
    "returns": {
-    "1d": 0.09,
-    "1w": -2.87,
-    "1m": 4.73,
-    "1y": 13.15
+    "1d": -1.03,
+    "1w": -2.04,
+    "1m": -0.28,
+    "1y": 11.85
    }
   },
   {
    "ticker": "SDO",
    "company": "Stadio Holdings Limited",
    "sector": "tech",
-   "market_cap": 13052588032,
+   "market_cap": 13153837056,
    "returns": {
-    "1d": 2.08,
-    "1w": 3.35,
-    "1m": 4.45,
-    "1y": 28.85
-   }
-  },
-  {
-   "ticker": "MSP",
-   "company": "MAS P.L.C.",
-   "sector": "property",
-   "market_cap": 12984045568,
-   "returns": {
-    "1d": -0.62,
-    "1w": -0.42,
-    "1m": -7.63,
-    "1y": -19.96
+    "1d": 0.78,
+    "1w": 1.37,
+    "1m": 5.41,
+    "1y": 26.65
    }
   },
   {
    "ticker": "CML",
    "company": "Coronation Fund Managers Limited",
    "sector": "other",
-   "market_cap": 12732150784,
+   "market_cap": 12910442496,
    "returns": {
-    "1d": -4.78,
-    "1w": -4.11,
-    "1m": -4.51,
-    "1y": -22.85
+    "1d": 1.4,
+    "1w": -6.62,
+    "1m": -7.58,
+    "1y": -23.33
+   }
+  },
+  {
+   "ticker": "MSP",
+   "company": "MAS P.L.C.",
+   "sector": "property",
+   "market_cap": 12776032256,
+   "returns": {
+    "1d": -1.6,
+    "1w": -1.45,
+    "1m": -7.26,
+    "1y": -17.9
    }
   },
   {
    "ticker": "JSE",
    "company": "JSE Limited",
    "sector": "financial",
-   "market_cap": 12403646464,
+   "market_cap": 12370403328,
    "returns": {
-    "1d": 0.79,
-    "1w": 2.48,
-    "1m": -5.51,
-    "1y": 13.38
+    "1d": -0.27,
+    "1w": 0.24,
+    "1m": -5.62,
+    "1y": 12.77
    }
   },
   {
    "ticker": "HCI",
    "company": "Hosken Consolidated Investments Limited",
    "sector": "industrial",
-   "market_cap": 12281183232,
+   "market_cap": 12217802752,
    "returns": {
-    "1d": 0.86,
-    "1w": -3.57,
-    "1m": -7.24,
-    "1y": 11.22
+    "1d": -0.52,
+    "1w": -3.62,
+    "1m": -11.03,
+    "1y": 12.63
    }
   },
   {
    "ticker": "ATT",
    "company": "Attacq Limited",
    "sector": "property",
-   "market_cap": 12204002304,
+   "market_cap": 12169013248,
    "returns": {
-    "1d": -0.46,
-    "1w": 1.33,
-    "1m": -2.94,
-    "1y": 7.04
-   }
-  },
-  {
-   "ticker": "WBC",
-   "company": "We Buy Cars Holdings Limited",
-   "sector": "other",
-   "market_cap": 11404865536,
-   "returns": {
-    "1d": -1.55,
-    "1w": -2.71,
-    "1m": -2.85,
-    "1y": -42.52
-   }
-  },
-  {
-   "ticker": "PPC",
-   "company": "PPC Ltd",
-   "sector": "industrial",
-   "market_cap": 11398517760,
-   "returns": {
-    "1d": 0.13,
-    "1w": 1.79,
-    "1m": 0.25,
-    "1y": 49.44
+    "1d": -0.29,
+    "1w": -0.74,
+    "1m": -4.19,
+    "1y": 6.88
    }
   },
   {
    "ticker": "SPP",
    "company": "The SPAR Group Ltd",
    "sector": "retail",
-   "market_cap": 11359885312,
+   "market_cap": 11933487104,
    "returns": {
-    "1d": -0.93,
-    "1w": 0.69,
-    "1m": 11.15,
-    "1y": -43.02
+    "1d": 5.05,
+    "1w": 1.18,
+    "1m": 20.05,
+    "1y": -39.77
+   }
+  },
+  {
+   "ticker": "WBC",
+   "company": "We Buy Cars Holdings Limited",
+   "sector": "other",
+   "market_cap": 11823392768,
+   "returns": {
+    "1d": 3.67,
+    "1w": 1.47,
+    "1m": -2.15,
+    "1y": -40.27
+   }
+  },
+  {
+   "ticker": "PPC",
+   "company": "PPC Ltd",
+   "sector": "industrial",
+   "market_cap": 11662576640,
+   "returns": {
+    "1d": 2.32,
+    "1w": -0.62,
+    "1m": -3.28,
+    "1y": 51.14
    }
   },
   {
    "ticker": "SUI",
    "company": "Sun International Limited",
    "sector": "retail",
-   "market_cap": 11032672256,
+   "market_cap": 11224420352,
    "returns": {
-    "1d": -1.0,
-    "1w": -1.38,
-    "1m": -2.74,
-    "1y": 17.0
+    "1d": 1.74,
+    "1w": -0.17,
+    "1m": -0.83,
+    "1y": 20.05
    }
   },
   {
@@ -1239,39 +1239,39 @@
    }
   },
   {
-   "ticker": "AFH",
-   "company": "Alexander Forbes Group Holdings Limited",
-   "sector": "financial",
-   "market_cap": 10157832192,
-   "returns": {
-    "1d": -0.38,
-    "1w": 8.55,
-    "1m": 5.64,
-    "1y": -5.18
-   }
-  },
-  {
    "ticker": "AEL",
    "company": "Altron Limited",
    "sector": "tech",
-   "market_cap": 10130265088,
+   "market_cap": 10173322240,
    "returns": {
-    "1d": -0.84,
-    "1w": 1.6,
-    "1m": -6.72,
-    "1y": 34.24
+    "1d": 0.43,
+    "1w": -2.37,
+    "1m": -9.38,
+    "1y": 36.43
+   }
+  },
+  {
+   "ticker": "AFH",
+   "company": "Alexander Forbes Group Holdings Limited",
+   "sector": "financial",
+   "market_cap": 9953910784,
+   "returns": {
+    "1d": -2.01,
+    "1w": -0.51,
+    "1m": 7.28,
+    "1y": -3.58
    }
   },
   {
    "ticker": "AFE",
    "company": "AECI Ltd",
    "sector": "other",
-   "market_cap": 10057955328,
+   "market_cap": 9918671872,
    "returns": {
-    "1d": -1.01,
-    "1w": 1.1,
-    "1m": -0.36,
-    "1y": 8.5
+    "1d": -1.38,
+    "1w": -2.25,
+    "1m": -4.83,
+    "1y": 6.46
    }
   },
   {
@@ -1281,57 +1281,57 @@
    "market_cap": 9491501056,
    "returns": {
     "1d": 0.0,
-    "1w": 0.57,
-    "1m": -10.26,
-    "1y": -23.25
+    "1w": -6.01,
+    "1m": -11.79,
+    "1y": -27.12
    }
   },
   {
    "ticker": "SAC",
    "company": "SA Corporate Real Estate Limited",
    "sector": "other",
-   "market_cap": 9158326272,
+   "market_cap": 9322847232,
    "returns": {
-    "1d": 0.92,
-    "1w": 2.17,
-    "1m": -1.2,
-    "1y": -9.09
+    "1d": 1.8,
+    "1w": 4.29,
+    "1m": -0.29,
+    "1y": -5.29
    }
   },
   {
    "ticker": "ITE",
    "company": "Italtile Limited",
    "sector": "retail",
-   "market_cap": 9002206208,
+   "market_cap": 8838530048,
    "returns": {
-    "1d": 0.65,
-    "1w": 1.17,
-    "1m": 0.78,
-    "1y": -13.72
-   }
-  },
-  {
-   "ticker": "CCD",
-   "company": "Cell C Holdings Limited",
-   "sector": "tech",
-   "market_cap": 8632599552,
-   "returns": {
-    "1d": -0.04,
-    "1w": -1.34,
-    "1m": 2.33,
-    "1y": 8990.91
+    "1d": -1.82,
+    "1w": -1.18,
+    "1m": -4.91,
+    "1y": -15.25
    }
   },
   {
    "ticker": "DIB",
    "company": "Dipula Properties Limited",
    "sector": "property",
-   "market_cap": 8475984384,
+   "market_cap": 8547310592,
    "returns": {
-    "1d": -0.42,
-    "1w": -0.28,
-    "1m": -1.67,
-    "1y": 3.51
+    "1d": 0.84,
+    "1w": -0.96,
+    "1m": -0.83,
+    "1y": 6.99
+   }
+  },
+  {
+   "ticker": "CCD",
+   "company": "Cell C Holdings Limited",
+   "sector": "tech",
+   "market_cap": 8500000256,
+   "returns": {
+    "1d": -1.54,
+    "1w": -2.53,
+    "1m": 0.04,
+    "1y": 7912.82
    }
   },
   {
@@ -1350,24 +1350,12 @@
    "ticker": "OCE",
    "company": "Oceana Group Limited",
    "sector": "food",
-   "market_cap": 8369812992,
+   "market_cap": 8342244352,
    "returns": {
-    "1d": 0.73,
-    "1w": -3.74,
-    "1m": 4.26,
-    "1y": 29.82
-   }
-  },
-  {
-   "ticker": "EXP",
-   "company": "Exemplar REITail Limited",
-   "sector": "other",
-   "market_cap": 8353748992,
-   "returns": {
-    "1d": -16.67,
-    "1w": -16.67,
-    "1m": -16.67,
-    "1y": 14445.45
+    "1d": -0.33,
+    "1w": -4.72,
+    "1m": 2.65,
+    "1y": 34.49
    }
   },
   {
@@ -1376,106 +1364,118 @@
    "sector": "property",
    "market_cap": 7809330688,
    "returns": {
-    "1d": -0.39,
-    "1w": 0.0,
-    "1m": -6.93,
-    "1y": -17.43
+    "1d": 0.0,
+    "1w": -0.91,
+    "1m": -7.08,
+    "1y": -18.29
    }
   },
   {
    "ticker": "BLU",
    "company": "Blu Label Unlimited Group Limited",
    "sector": "tech",
-   "market_cap": 7671146496,
+   "market_cap": 7770537472,
    "returns": {
-    "1d": 1.57,
-    "1w": 1.08,
-    "1m": 2.68,
-    "1y": -13.0
-   }
-  },
-  {
-   "ticker": "ARL",
-   "company": "Astral Foods Limited",
-   "sector": "other",
-   "market_cap": 7444466688,
-   "returns": {
-    "1d": 1.6,
-    "1w": 4.63,
-    "1m": -3.22,
-    "1y": -23.05
-   }
-  },
-  {
-   "ticker": "RLO",
-   "company": "Reunert Limited",
-   "sector": "industrial",
-   "market_cap": 7378941952,
-   "returns": {
-    "1d": -0.15,
-    "1w": -6.97,
-    "1m": -13.92,
-    "1y": -24.68
+    "1d": 1.3,
+    "1w": 2.75,
+    "1m": 4.75,
+    "1y": -13.13
    }
   },
   {
    "ticker": "WBO",
    "company": "Wilson Bayly Holmes-Ovcon Limited",
    "sector": "industrial",
-   "market_cap": 7305924608,
+   "market_cap": 7465908224,
    "returns": {
-    "1d": 0.8,
-    "1w": -0.61,
-    "1m": -7.35,
-    "1y": -7.27
+    "1d": 2.19,
+    "1w": 0.44,
+    "1m": -13.31,
+    "1y": -6.18
+   }
+  },
+  {
+   "ticker": "ARL",
+   "company": "Astral Foods Limited",
+   "sector": "other",
+   "market_cap": 7456098816,
+   "returns": {
+    "1d": 0.16,
+    "1w": 2.29,
+    "1m": -4.97,
+    "1y": -22.46
+   }
+  },
+  {
+   "ticker": "RLO",
+   "company": "Reunert Limited",
+   "sector": "industrial",
+   "market_cap": 7374227968,
+   "returns": {
+    "1d": -0.06,
+    "1w": -4.09,
+    "1m": -11.67,
+    "1y": -23.75
    }
   },
   {
    "ticker": "BTN",
    "company": "Burstone Group Limited",
    "sector": "property",
-   "market_cap": 7226676224,
+   "market_cap": 7211281920,
    "returns": {
-    "1d": -2.87,
-    "1w": -0.63,
-    "1m": -3.17,
-    "1y": -1.46
+    "1d": -0.11,
+    "1w": -4.87,
+    "1m": -6.23,
+    "1y": -3.97
+   }
+  },
+  {
+   "ticker": "EXP",
+   "company": "Exemplar REITail Limited",
+   "sector": "other",
+   "market_cap": 6964938240,
+   "returns": {
+    "1d": -16.62,
+    "1w": -16.62,
+    "1m": -16.62,
+    "1y": 14452.73
    }
   },
   {
    "ticker": "EMI",
    "company": "Emira Property Fund Limited",
    "sector": "other",
-   "market_cap": 6971563008,
+   "market_cap": 6882723328,
    "returns": {
-    "1d": 2.01,
-    "1w": 9.99,
-    "1m": 10.14,
-    "1y": 6.67
+    "1d": -1.27,
+    "1w": 4.55,
+    "1m": 3.66,
+    "1y": 4.03
    }
   },
   {
    "ticker": "TSG",
    "company": "Tsogo Sun Limited",
    "sector": "other",
-   "market_cap": 6758961152,
+   "market_cap": 6807238656,
    "returns": {
-    "1d": 1.43,
-    "1w": -0.14,
-    "1m": -2.07,
-    "1y": -0.7
+    "1d": 0.71,
+    "1w": -0.7,
+    "1m": -1.95,
+    "1y": 5.07
    }
   },
   {
-   "ticker": "SEA",
-   "company": "Spear Reit Limited",
-   "sector": "property",
-   "market_cap": 6520610304,
+   "ticker": "THA",
+   "company": "Tharisa plc",
+   "sector": "mining",
+   "market_cap": 6577666560,
    "returns": {
-    "1d": 1.56,
-    "1w": 2.2,
-    "1m": -5.11,
-    "1y": 13.44
+    "1d": 0.91,
+    "1w": 3.84,
+    "1m": -3.48,
+    "1y": 0.91
    }
   }
  ],
@@ -1484,132 +1484,132 @@
    "name": "JSE Top 40",
    "symbol": "STX40.JO",
    "type": "index",
-   "value": 10262.0,
+   "value": 10255.0,
    "returns": {
-    "1d": 0.45,
-    "1w": 5.63,
-    "1m": 0.95,
-    "1y": -0.93
+    "1d": -0.14,
+    "1w": 1.23,
+    "1m": -3.13,
+    "1y": -1.99
    }
   },
   {
    "name": "Financial",
    "symbol": "STXFIN.JO",
    "type": "index",
-   "value": 2583.0,
+   "value": 2564.0,
    "returns": {
-    "1d": -0.42,
-    "1w": 2.34,
-    "1m": -0.19,
-    "1y": 9.91
+    "1d": 0.27,
+    "1w": 0.75,
+    "1m": -5.11,
+    "1y": 9.34
    }
   },
   {
    "name": "Industrial",
    "symbol": "STXIND.JO",
    "type": "index",
-   "value": 12552.0,
+   "value": 12460.0,
    "returns": {
-    "1d": 0.84,
-    "1w": 3.61,
-    "1m": 2.76,
-    "1y": -6.55
+    "1d": 0.38,
+    "1w": 0.56,
+    "1m": -3.07,
+    "1y": -6.58
    }
   },
   {
    "name": "Resources",
    "symbol": "STXRES.JO",
    "type": "index",
-   "value": 11754.0,
+   "value": 11973.0,
    "returns": {
-    "1d": 1.4,
-    "1w": 11.9,
-    "1m": 1.46,
-    "1y": -2.27
+    "1d": -0.18,
+    "1w": 3.99,
+    "1m": -0.74,
+    "1y": -4.41
    }
   },
   {
    "name": "Property",
    "symbol": "STXPRO.JO",
    "type": "index",
-   "value": 1399.0,
+   "value": 1387.0,
    "returns": {
-    "1d": 0.58,
-    "1w": 2.12,
-    "1m": -0.85,
-    "1y": -1.89
+    "1d": -0.86,
+    "1w": -0.36,
+    "1m": -3.07,
+    "1y": -1.35
    }
   },
   {
    "name": "NewGold ETF",
    "symbol": "GLD.JO",
    "type": "commodity",
-   "value": 58665.0,
+   "value": 59660.0,
    "returns": {
-    "1d": 0.26,
-    "1w": 3.97,
-    "1m": -3.12,
-    "1y": -11.06
+    "1d": -0.88,
+    "1w": 2.32,
+    "1m": -4.01,
+    "1y": -10.75
    }
   },
   {
    "name": "World Markets",
    "symbol": "ETFWLD.JO",
    "type": "index",
-   "value": 12153.0,
+   "value": 12045.0,
    "returns": {
-    "1d": 0.44,
-    "1w": 4.08,
-    "1m": 2.28,
-    "1y": 11.41
+    "1d": -0.15,
+    "1w": 1.83,
+    "1m": 2.48,
+    "1y": 10.79
    }
   },
   {
    "name": "USD/ZAR",
    "symbol": "USDZAR=X",
    "type": "currency",
-   "value": 17.448299407958984,
+   "value": 17.424240112304688,
    "returns": {
-    "1d": 0.53,
-    "1w": -0.42,
-    "1m": 6.38,
-    "1y": 3.5
+    "1d": 0.31,
+    "1w": 0.44,
+    "1m": 5.73,
+    "1y": 3.82
    }
   },
   {
    "name": "Gold ($/oz)",
    "symbol": "GC=F",
    "type": "commodity",
-   "value": 3770.89990234375,
+   "value": 3783.300048828125,
    "returns": {
-    "1d": 2.48,
-    "1w": 6.65,
-    "1m": -4.3,
-    "1y": -10.66
+    "1d": 0.33,
+    "1w": 3.95,
+    "1m": -7.11,
+    "1y": -10.61
    }
   },
   {
    "name": "Brent Crude",
    "symbol": "BZ=F",
    "type": "commodity",
-   "value": 92.94000244140625,
+   "value": 91.62999725341797,
    "returns": {
-    "1d": -2.51,
-    "1w": -1.77,
-    "1m": -10.29,
-    "1y": 48.82
+    "1d": -1.41,
+    "1w": -3.99,
+    "1m": -3.16,
+    "1y": 46.21
    }
   },
   {
    "name": "Platinum ($/oz)",
    "symbol": "PL=F",
    "type": "commodity",
-   "value": 1354.800048828125,
+   "value": 1351.0999755859375,
    "returns": {
-    "1d": 2.44,
-    "1w": 9.13,
-    "1m": -5.42,
-    "1y": -17.59
+    "1d": -0.27,
+    "1w": 2.83,
+    "1m": -9.99,
+    "1y": -18.44
    }
   }
  ]
