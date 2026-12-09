@@ -1,8 +1,8 @@
 {
  "period": {
   "start": "2026-07-31",
-  "end": "2026-12-08",
-  "days": 93,
+  "end": "2026-12-09",
+  "days": 94,
   "cash_dates": [
    "2026-08-03",
    "2026-09-01",
@@ -16,14 +16,14 @@
    "name": "Daily Trader",
    "news_sensitivity": "high",
    "total_in": 100000.0,
-   "final_cash": 2450.85,
-   "final_holdings_value": 94358.91,
-   "final_portfolio": 96809.76,
-   "return_pct": -3.2,
+   "final_cash": 2479.22,
+   "final_holdings_value": 94147.18,
+   "final_portfolio": 96626.41,
+   "return_pct": -3.4,
    "realized": -2218.06,
-   "unrealized": 1614.55,
+   "unrealized": 1402.83,
    "total_costs": 3146.65,
-   "total_dividends": 559.92,
+   "total_dividends": 588.29,
    "num_trades": 118,
    "risk": "CAUTIOUS",
    "news": [
@@ -398,11 +398,15 @@
     ],
     [
      "2026-12-07",
-     96809.76
+     96598.04
     ],
     [
      "2026-12-08",
-     96809.76
+     96598.04
+    ],
+    [
+     "2026-12-09",
+     96626.41
     ]
    ],
    "holdings": {
@@ -410,56 +414,56 @@
      "shares": 154.44,
      "cost": 16.1,
      "buy_date": "2026-08-24",
-     "current_price": 15.23,
+     "current_price": 15.49,
      "sector": "property"
     },
     "SUR": {
      "shares": 186.05,
      "cost": 42.3,
      "buy_date": "2026-10-02",
-     "current_price": 42.6,
+     "current_price": 42.0,
      "sector": "retail"
     },
     "GND": {
      "shares": 98.08,
      "cost": 27.64,
      "buy_date": "2026-10-12",
-     "current_price": 29.03,
+     "current_price": 29.14,
      "sector": "other"
     },
     "RES": {
      "shares": 64.48,
      "cost": 78.2,
      "buy_date": "2026-10-14",
-     "current_price": 73.1,
+     "current_price": 73.52,
      "sector": "property"
     },
     "SHP": {
      "shares": 4.34,
      "cost": 335.23,
      "buy_date": "2026-10-15",
-     "current_price": 350.0,
+     "current_price": 348.99,
      "sector": "retail"
     },
     "RBO": {
      "shares": 2081.27,
      "cost": 5.3,
      "buy_date": "2026-10-19",
-     "current_price": 5.54,
+     "current_price": 5.46,
      "sector": "retail"
     },
     "NED": {
      "shares": 7.45,
      "cost": 289.45,
      "buy_date": "2026-10-22",
-     "current_price": 266.09,
+     "current_price": 264.0,
      "sector": "financial"
     },
     "PIK": {
      "shares": 369.93,
      "cost": 25.3,
      "buy_date": "2026-11-05",
-     "current_price": 27.08,
+     "current_price": 26.54,
      "sector": "retail"
     },
     "OAO": {
@@ -473,7 +477,7 @@
      "shares": 46.07,
      "cost": 69.0,
      "buy_date": "2026-11-16",
-     "current_price": 69.67,
+     "current_price": 70.19,
      "sector": "telecoms"
     },
     "CPR": {
@@ -487,28 +491,28 @@
      "shares": 111.4,
      "cost": 41.92,
      "buy_date": "2026-11-17",
-     "current_price": 43.48,
+     "current_price": 43.6,
      "sector": "financial"
     },
     "DRD": {
      "shares": 184.57,
      "cost": 36.26,
      "buy_date": "2026-11-18",
-     "current_price": 38.85,
+     "current_price": 39.35,
      "sector": "mining"
     },
     "NPN": {
      "shares": 4.38,
      "cost": 628.0,
      "buy_date": "2026-11-20",
-     "current_price": 653.04,
+     "current_price": 658.12,
      "sector": "tech"
     },
     "RDF": {
      "shares": 494.76,
      "cost": 5.84,
      "buy_date": "2026-11-23",
-     "current_price": 5.82,
+     "current_price": 5.9,
      "sector": "property"
     },
     "HLM": {
@@ -529,35 +533,35 @@
      "shares": 467.62,
      "cost": 8.49,
      "buy_date": "2026-12-03",
-     "current_price": 8.6,
+     "current_price": 8.46,
      "sector": "tech"
     },
     "IMP": {
      "shares": 48.61,
      "cost": 188.14,
      "buy_date": "2026-12-04",
-     "current_price": 188.14,
+     "current_price": 189.83,
      "sector": "mining"
     },
     "TGA": {
-     "shares": 28.03,
-     "cost": 130.5,
+     "shares": 28.25,
+     "cost": 129.49,
      "buy_date": "2026-12-07",
-     "current_price": 130.5,
+     "current_price": 129.49,
      "sector": "mining"
     }
    },
    "sector_composition": {
-    "property": 10.3,
-    "retail": 32.0,
-    "other": 2.9,
+    "property": 10.4,
+    "retail": 31.6,
+    "other": 3.0,
     "financial": 7.1,
     "energy": 5.1,
     "telecoms": 3.3,
-    "mining": 21.9,
+    "mining": 22.1,
     "tech": 7.1,
     "industrial": 7.8,
-    "cash": 2.5
+    "cash": 2.6
    },
    "all_trades": [
     {
@@ -1617,24 +1621,13 @@
      "date": "2026-12-07",
      "ticker": "TGA",
      "action": "BUY",
-     "shares": 28.030577549086274,
-     "price": 130.5,
+     "shares": 28.24921129165,
+     "price": 129.49,
      "gain": 0,
      "reason": "TT BULLISH, CAUTIOUS market"
     }
    ],
    "decisions": [
-    {
-     "date": "2026-11-30",
-     "risk": "CAUTIOUS",
-     "news": [
-      "SA PPI inflation 3.8% \u2014 pipeline pressures easing",
-      "Pick n Pay CEO \u2014 turnaround plan showing early results",
-      "Global markets cautious ahead of Jackson Hole"
-     ],
-     "log": [],
-     "no_trade": true
-    },
     {
      "date": "2026-12-01",
      "risk": "CAUTIOUS",
@@ -1681,11 +1674,22 @@
      "risk": "CAUTIOUS",
      "news": [],
      "log": [
-      "\ud83d\udfe2 BUY TGA @ R130.50 \u2014 BULLISH, CAUTIOUS"
+      "\ud83d\udfe2 BUY TGA @ R129.49 \u2014 BULLISH, CAUTIOUS"
      ]
     },
     {
      "date": "2026-12-08",
+     "risk": "CAUTIOUS",
+     "news": [
+      "SA PPI inflation 3.8% \u2014 pipeline pressures easing",
+      "Pick n Pay CEO \u2014 turnaround plan showing early results",
+      "Global markets cautious ahead of Jackson Hole"
+     ],
+     "log": [],
+     "no_trade": true
+    },
+    {
+     "date": "2026-12-09",
      "risk": "CAUTIOUS",
      "news": [
       "SA PPI inflation 3.8% \u2014 pipeline pressures easing",
@@ -1702,11 +1706,11 @@
    "news_sensitivity": "medium",
    "total_in": 100000.0,
    "final_cash": 2406.96,
-   "final_holdings_value": 96009.14,
-   "final_portfolio": 98416.1,
-   "return_pct": -1.6,
+   "final_holdings_value": 96086.71,
+   "final_portfolio": 98493.67,
+   "return_pct": -1.5,
    "realized": 412.15,
-   "unrealized": 458.09,
+   "unrealized": 535.66,
    "total_costs": 2454.14,
    "total_dividends": 0,
    "num_trades": 54,
@@ -2081,11 +2085,15 @@
     ],
     [
      "2026-12-07",
-     98416.1
+     98493.67
     ],
     [
      "2026-12-08",
-     98416.1
+     98493.67
+    ],
+    [
+     "2026-12-09",
+     98493.67
     ]
    ],
    "holdings": {
@@ -2093,14 +2101,14 @@
      "shares": 147.38,
      "cost": 15.6,
      "buy_date": "2026-09-11",
-     "current_price": 15.23,
+     "current_price": 15.49,
      "sector": "property"
     },
     "SUR": {
      "shares": 31.34,
      "cost": 41.5,
      "buy_date": "2026-10-16",
-     "current_price": 42.6,
+     "current_price": 42.0,
      "sector": "retail"
     },
     "HLM": {
@@ -2121,7 +2129,7 @@
      "shares": 353.62,
      "cost": 66.37,
      "buy_date": "2026-11-20",
-     "current_price": 69.67,
+     "current_price": 70.19,
      "sector": "telecoms"
     },
     "CPR": {
@@ -2135,7 +2143,7 @@
      "shares": 60.2,
      "cost": 268.28,
      "buy_date": "2026-11-27",
-     "current_price": 266.09,
+     "current_price": 264.0,
      "sector": "financial"
     },
     "PMV": {
@@ -2148,12 +2156,12 @@
    },
    "sector_composition": {
     "property": 2.3,
-    "retail": 1.4,
-    "industrial": 31.1,
+    "retail": 1.3,
+    "industrial": 31.0,
     "energy": 8.3,
-    "telecoms": 25.0,
+    "telecoms": 25.2,
     "mining": 13.2,
-    "financial": 16.3,
+    "financial": 16.1,
     "cash": 2.4
    },
    "all_trades": [
@@ -2725,11 +2733,11 @@
    "news_sensitivity": "low",
    "total_in": 100000.0,
    "final_cash": 10548.11,
-   "final_holdings_value": 83745.41,
-   "final_portfolio": 94293.53,
-   "return_pct": -5.7,
+   "final_holdings_value": 84240.67,
+   "final_portfolio": 94788.78,
+   "return_pct": -5.2,
    "realized": -5233.97,
-   "unrealized": -752.32,
+   "unrealized": -257.07,
    "total_costs": 788.38,
    "total_dividends": 1068.2,
    "num_trades": 15,
@@ -3104,11 +3112,15 @@
     ],
     [
      "2026-12-07",
-     94293.53
+     94788.78
     ],
     [
      "2026-12-08",
-     94293.53
+     94788.78
+    ],
+    [
+     "2026-12-09",
+     94788.78
     ]
    ],
    "holdings": {
@@ -3130,44 +3142,44 @@
      "shares": 382.93,
      "cost": 16.2,
      "buy_date": "2026-08-19",
-     "current_price": 15.23,
+     "current_price": 15.49,
      "sector": "property"
     },
     "NED": {
      "shares": 41.95,
      "cost": 295.85,
      "buy_date": "2026-09-16",
-     "current_price": 266.09,
+     "current_price": 264.0,
      "sector": "financial"
     },
     "TKG": {
      "shares": 355.19,
      "cost": 66.34,
      "buy_date": "2026-11-18",
-     "current_price": 69.67,
+     "current_price": 70.19,
      "sector": "telecoms"
     },
     "RDF": {
      "shares": 3922.33,
      "cost": 6.0,
      "buy_date": "2026-11-18",
-     "current_price": 5.82,
+     "current_price": 5.9,
      "sector": "property"
     },
     "SBP": {
      "shares": 44.44,
      "cost": 143.0,
      "buy_date": "2026-11-18",
-     "current_price": 170.0,
+     "current_price": 169.66,
      "sector": "financial"
     }
    },
    "sector_composition": {
     "industrial": 12.3,
-    "property": 30.4,
-    "financial": 19.9,
-    "telecoms": 26.2,
-    "cash": 11.2
+    "property": 30.7,
+    "financial": 19.6,
+    "telecoms": 26.3,
+    "cash": 11.1
    },
    "all_trades": [
     {
