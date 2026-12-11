@@ -9216,5 +9216,61 @@
     "price_current": 5889.0,
     "performance_pct": null,
     "dividends_paid": 0
+  },
+  {
+    "ticker": "SBK",
+    "company": "Standard Bank Group Ltd",
+    "date": "2026-12-11",
+    "title": "Standard Bank Voluntary Trading Update — 11 Months to November 2026",
+    "sens_url": "https://www.sharenet.co.za/v3/sens.php?date=2026-12-11",
+    "rating": "BULLISH",
+    "summary": "Standard Bank released a voluntary trading update for the 11 months to November 2026, an early look at full-year performance from SA's largest bank by assets.",
+    "review": "Standard Bank doesn't do trading updates on a whim. When SA's biggest lender speaks early, it's usually because there's something worth saying — navigating a slowing consumer, a volatile currency, and a lending environment tighter than a drum. The voluntary nature suggests numbers good enough to share, not so good they need burying. At R285.49, up 3.6% in a year, the market hasn't priced in fireworks.\n\nThe real story is the divergence within SA banking — while smaller lenders fight for margin in unsecured lending, Standard Bank's Africa franchise and investment banking arm provide buffers the domestic-only banks lack. A clean update with no impairment bombshells is a win. The risk is the consumer credit cycle turns faster than expected, but for now Standard Bank is doing what it does best: being boring and reliable. BULLISH.",
+    "price_at_review": 28549,
+    "price_current": 28549,
+    "performance_pct": null,
+    "dividends_paid": 0
+  },
+  {
+    "ticker": "KAL",
+    "company": "Kal Group Ltd",
+    "date": "2026-12-11",
+    "title": "Kal Group Acquires Eight KFC Restaurant Offerings",
+    "sens_url": "https://www.sharenet.co.za/v3/sens.php?date=2026-12-11",
+    "rating": "BULLISH",
+    "summary": "Kal Group announced the voluntary acquisition of eight KFC restaurant offerings, expanding into the quick-service restaurant sector.",
+    "review": "Kal Group is making a bold QSR play. Eight KFC offerings is not a dabble — it's a statement from a company whose core has been agricultural supply and retail. The move into KFC franchising puts Kal into one of SA's most resilient consumer categories: fried chicken. When the economy tanks, people trade down, not out, and KFC has the pricing ladder to catch everyone. At R45.94, down 9% in a year, this acquisition comes at a valuation suggesting the market hasn't been paying attention.\n\nThe playbook is familiar: use the balance sheet to acquire cash-generating franchise assets with established brand power. KFC's supply chain is bulletproof, the brand untouchable in SA, and eight stores give Kal meaningful scale from day one. The risk is execution — restaurant margins are thin and labour-intensive — but the reward is diversified earnings uncorrelated with maize prices. BULLISH — the kind of off-balance-sheet thinking that turns an agri-retail stock into something more interesting.",
+    "price_at_review": 4594,
+    "price_current": 4594,
+    "performance_pct": null,
+    "dividends_paid": 0
+  },
+  {
+    "ticker": "HAR",
+    "company": "Harmony Gold Mining Company Ltd",
+    "date": "2026-12-11",
+    "title": "Harmony Reports a Loss-of-Life Incident at Target Mine",
+    "sens_url": "https://www.sharenet.co.za/v3/sens.php?date=2026-12-11",
+    "rating": "BEARISH",
+    "summary": "Harmony Gold reported a fatal incident at its Target mine — a tragic reminder of deep-level mining risks.",
+    "review": "Another life lost underground. Harmony's Target mine incident is a tragic reminder that no safety protocol eliminates the danger of pulling gold from 3km below the surface. The mine faces a Section 54 shutdown from the DMRE, meaning lost production days when Harmony can least afford them. The stock at R255.73 is already down 24.8% in a year, reflecting gold price weakness and operational headwinds.\n\nBeyond the human cost, this is a financial hit. A Section 54 stoppage at Target — even for a week — costs millions in lost ounces. Harmony's safety record has been better than peers, but one incident resets the scoreboard. The gold price isn't helping, and production misses compound the damage. BEARISH near-term — the stock trades heavy until the DMRE investigation concludes. Thoughts are with the family and the underground team.",
+    "price_at_review": 25573,
+    "price_current": 25573,
+    "performance_pct": null,
+    "dividends_paid": 0
+  },
+  {
+    "ticker": "MTN",
+    "company": "MTN Group Ltd",
+    "date": "2026-12-11",
+    "title": "SA Regulatory Approval of IHS Holding Transaction",
+    "sens_url": "https://www.sharenet.co.za/v3/sens.php?date=2026-12-11",
+    "rating": "BULLISH",
+    "summary": "MTN received SA regulatory approval for the IHS tower transaction, unlocking a capital-light balance sheet move.",
+    "review": "This is the rubber stamp MTN has been waiting for. The IHS tower transaction — selling and leasing back tower infrastructure — transforms a telco's balance sheet. SA regulatory approval means the deal can close, unlocking cash for debt reduction or network investment. At R238.09, MTN is up 50.9% in a year — the market has already priced in good news, but this removes a key overhang.\n\nThe tower sale playbook has worked for operators across Africa: Vodacom did it, Airtel did it, MTN follows. Towers are real estate, not competitive advantage. Selling them to IHS and leasing back frees capital for spectrum, fibre, and fintech. The risk is the stock has already run hard, but regulatory approvals tend to be 'buy the news' events. BULLISH — smart capital allocation from a management team that finally seems to be executing.",
+    "price_at_review": 23809,
+    "price_current": 23809,
+    "performance_pct": null,
+    "dividends_paid": 0
   }
 ]
