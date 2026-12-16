@@ -1,76 +1,76 @@
 {
   "Going with the Herd": {
     "name": "Going with the Herd",
-    "cash": 7042.34,
-    "total_invested": 100000.0,
-    "realized": -6675.65,
-    "unrealized": -4898.01,
-    "costs": 638.0,
-    "final_portfolio": 87788.35,
+    "cash": 8433.99,
+    "total_invested": 125000.0,
+    "realized": -2027.92,
+    "unrealized": -1065.01,
+    "costs": 764.63,
+    "final_portfolio": 121142.44,
     "holdings": {
       "AGL": {
         "shares": 7.129401314513312,
         "avg_cost": 872.29,
-        "current_price": 717.73,
+        "current_price": 758.15,
         "buy_date": "2026-08-19",
-        "value": 5116.99,
-        "unrealized": -1101.92
+        "value": 5405.16,
+        "unrealized": -813.75
       },
       "EXX": {
         "shares": 32.6886506793395,
         "avg_cost": 190.01,
-        "current_price": 171.05,
+        "current_price": 189.29,
         "buy_date": "2026-08-19",
-        "value": 5591.39,
-        "unrealized": -619.78
-      },
-      "ABG": {
-        "shares": 27.49632187899088,
-        "avg_cost": 225.61,
-        "current_price": 214.37,
-        "buy_date": "2026-08-19",
-        "value": 5894.39,
-        "unrealized": -309.06
+        "value": 6187.63,
+        "unrealized": -23.54
       },
       "NED": {
-        "shares": 8.201605329853093,
-        "avg_cost": 306.13,
-        "current_price": 266.99,
-        "buy_date": "2026-08-19",
-        "value": 2189.75,
-        "unrealized": -321.01
+        "shares": 42.04657093547124,
+        "avg_cost": 295.85,
+        "current_price": 255.7,
+        "buy_date": "2026-09-16",
+        "value": 10751.31,
+        "unrealized": -1688.17
       },
       "NPN": {
-        "shares": 27.528677187565826,
+        "shares": 27.46368074025954,
         "avg_cost": 682.26,
-        "current_price": 611.16,
+        "current_price": 679.67,
         "buy_date": "2026-10-21",
-        "value": 16824.43,
-        "unrealized": -1957.29
+        "value": 18666.24,
+        "unrealized": -71.13
       },
       "PRX": {
-        "shares": 9.464490344374816,
+        "shares": 9.534324165066447,
         "avg_cost": 635.0,
-        "current_price": 571.9,
+        "current_price": 617.81,
         "buy_date": "2026-10-21",
-        "value": 5412.74,
-        "unrealized": -597.21
+        "value": 5890.4,
+        "unrealized": -163.9
       },
       "DSY": {
-        "shares": 83.64925527398596,
+        "shares": 87.72951053929192,
         "avg_cost": 268.6,
-        "current_price": 266.18,
+        "current_price": 290.0,
         "buy_date": "2026-11-18",
-        "value": 22265.76,
-        "unrealized": -202.43
+        "value": 25441.56,
+        "unrealized": 1877.41
       },
       "NTC": {
-        "shares": 916.0401218121223,
+        "shares": 551.308417547223,
         "avg_cost": 18.82,
-        "current_price": 19.05,
+        "current_price": 18.49,
         "buy_date": "2026-11-18",
-        "value": 17450.56,
-        "unrealized": 210.69
+        "value": 10193.69,
+        "unrealized": -181.93
+      },
+      "LHC": {
+        "shares": 2357.2238147026937,
+        "avg_cost": 12.8,
+        "current_price": 12.8,
+        "buy_date": "2026-12-16",
+        "value": 30172.46,
+        "unrealized": 0.0
       }
     },
     "all_trades": [
@@ -94,37 +94,37 @@
       },
       {
         "date": "2026-08-19",
-        "ticker": "ABG",
+        "ticker": "SBK",
         "action": "BUY",
-        "shares": 27.49632187899088,
-        "price": 225.61,
+        "shares": 19.256985096911695,
+        "price": 322.14,
         "gain": 0,
         "reason": "FMS: Following consensus: overweight commodities, banks, healthcare, gold"
       },
       {
         "date": "2026-08-19",
-        "ticker": "NED",
+        "ticker": "ABG",
         "action": "BUY",
-        "shares": 8.201605329853093,
-        "price": 306.13,
+        "shares": 11.128750674296029,
+        "price": 225.61,
         "gain": 0,
         "reason": "FMS: Following consensus: overweight commodities, banks, healthcare, gold"
       },
       {
         "date": "2026-09-16",
-        "ticker": "SOL",
+        "ticker": "NED",
         "action": "BUY",
-        "shares": 53.322585904869804,
-        "price": 233.26,
+        "shares": 42.04657093547124,
+        "price": 295.85,
         "gain": 0,
         "reason": "FMS: Following consensus: overweight commodities, banks, energy, em_exposed, cyclicals"
       },
       {
         "date": "2026-09-16",
-        "ticker": "MTA",
+        "ticker": "SOL",
         "action": "BUY",
-        "shares": 2385.1192790843415,
-        "price": 4.98,
+        "shares": 50.91504067028546,
+        "price": 233.26,
         "gain": 0,
         "reason": "FMS: Following consensus: overweight commodities, banks, energy, em_exposed, cyclicals"
       },
@@ -132,7 +132,7 @@
         "date": "2026-10-21",
         "ticker": "NPN",
         "action": "BUY",
-        "shares": 27.528677187565826,
+        "shares": 27.46368074025954,
         "price": 682.26,
         "gain": 0,
         "reason": "FMS: Following consensus: overweight technology, healthcare, industrials"
@@ -141,7 +141,7 @@
         "date": "2026-10-21",
         "ticker": "PRX",
         "action": "BUY",
-        "shares": 9.464490344374816,
+        "shares": 9.534324165066447,
         "price": 635.0,
         "gain": 0,
         "reason": "FMS: Following consensus: overweight technology, healthcare, industrials"
@@ -150,25 +150,16 @@
         "date": "2026-11-18",
         "ticker": "SOL",
         "action": "SELL",
-        "shares": 53.322585904869804,
+        "shares": 50.91504067028546,
         "price": 211.84,
-        "gain": -1142.169790082311,
-        "reason": "FMS: Following consensus: overweight technology, healthcare, industrials, banks"
-      },
-      {
-        "date": "2026-11-18",
-        "ticker": "MTA",
-        "action": "SELL",
-        "shares": 2385.1192790843415,
-        "price": 2.66,
-        "gain": -5533.476727475673,
+        "gain": -1090.6001711575136,
         "reason": "FMS: Following consensus: overweight technology, healthcare, industrials, banks"
       },
       {
         "date": "2026-11-18",
         "ticker": "DSY",
         "action": "BUY",
-        "shares": 83.64925527398596,
+        "shares": 87.72951053929192,
         "price": 268.6,
         "gain": 0,
         "reason": "FMS: Following consensus: overweight technology, healthcare, industrials, banks"
@@ -177,37 +168,64 @@
         "date": "2026-11-18",
         "ticker": "NTC",
         "action": "BUY",
-        "shares": 916.0401218121223,
+        "shares": 551.308417547223,
         "price": 18.82,
         "gain": 0,
         "reason": "FMS: Following consensus: overweight technology, healthcare, industrials, banks"
+      },
+      {
+        "date": "2026-12-16",
+        "ticker": "SBK",
+        "action": "SELL",
+        "shares": 19.256985096911695,
+        "price": 278.17,
+        "gain": -846.7296347112069,
+        "reason": "FMS: Following consensus: overweight healthcare, telecom, technology, defensive"
+      },
+      {
+        "date": "2026-12-16",
+        "ticker": "ABG",
+        "action": "SELL",
+        "shares": 11.128750674296029,
+        "price": 217.47,
+        "gain": -90.58803048877007,
+        "reason": "FMS: Following consensus: overweight healthcare, telecom, technology, defensive"
+      },
+      {
+        "date": "2026-12-16",
+        "ticker": "LHC",
+        "action": "BUY",
+        "shares": 2357.2238147026937,
+        "price": 12.8,
+        "gain": 0,
+        "reason": "FMS: Following consensus: overweight healthcare, telecom, technology, defensive"
       }
     ]
   },
   "The Contrarian": {
     "name": "The Contrarian",
-    "cash": 4783.06,
-    "total_invested": 100000.0,
+    "cash": 4467.46,
+    "total_invested": 125000.0,
     "realized": -8.03,
-    "unrealized": -2060.23,
-    "costs": 498.62,
-    "final_portfolio": 97433.11,
+    "unrealized": -5849.81,
+    "costs": 624.57,
+    "final_portfolio": 118517.62,
     "holdings": {
       "RDF": {
         "shares": 998.219176988253,
         "avg_cost": 6.23,
-        "current_price": 5.85,
+        "current_price": 5.82,
         "buy_date": "2026-08-19",
-        "value": 5839.58,
-        "unrealized": -379.32
+        "value": 5809.64,
+        "unrealized": -409.27
       },
       "HYP": {
         "shares": 105.77606463864609,
         "avg_cost": 58.72,
-        "current_price": 55.85,
+        "current_price": 55.17,
         "buy_date": "2026-08-19",
-        "value": 5907.59,
-        "unrealized": -303.58
+        "value": 5835.67,
+        "unrealized": -375.51
       },
       "GRT": {
         "shares": 361.50612931929675,
@@ -220,50 +238,58 @@
       "NED": {
         "shares": 41.36437537418841,
         "avg_cost": 295.85,
-        "current_price": 266.99,
+        "current_price": 255.7,
         "buy_date": "2026-09-16",
-        "value": 11043.87,
-        "unrealized": -1193.78
+        "value": 10576.87,
+        "unrealized": -1660.78
       },
-      "ABG": {
-        "shares": 54.8737901211045,
-        "avg_cost": 220.11,
-        "current_price": 214.37,
+      "SBK": {
+        "shares": 38.54069990604778,
+        "avg_cost": 313.39,
+        "current_price": 278.17,
         "buy_date": "2026-09-16",
-        "value": 11763.29,
-        "unrealized": -314.98
+        "value": 10720.87,
+        "unrealized": -1357.4
       },
       "SPG": {
-        "shares": 1108.5891626080718,
+        "shares": 1097.7084686236476,
         "avg_cost": 16.68,
-        "current_price": 16.45,
+        "current_price": 16.0,
         "buy_date": "2026-10-21",
-        "value": 18236.29,
-        "unrealized": -254.98
+        "value": 17563.34,
+        "unrealized": -746.44
       },
       "MTH": {
-        "shares": 56.16330392551284,
+        "shares": 57.78115002695869,
         "avg_cost": 112.18,
-        "current_price": 105.15,
+        "current_price": 106.03,
         "buy_date": "2026-10-21",
-        "value": 5905.57,
-        "unrealized": -394.83
+        "value": 6126.54,
+        "unrealized": -355.35
       },
       "WHL": {
-        "shares": 686.1107320074595,
+        "shares": 682.3280225834716,
         "avg_cost": 34.74,
-        "current_price": 36.94,
+        "current_price": 34.81,
         "buy_date": "2026-11-18",
-        "value": 25344.93,
-        "unrealized": 1509.44
+        "value": 23751.84,
+        "unrealized": 47.76
       },
       "SOL": {
-        "shares": 14.792720276828984,
+        "shares": 15.413053195018852,
         "avg_cost": 211.84,
-        "current_price": 203.18,
+        "current_price": 186.36,
         "buy_date": "2026-11-18",
-        "value": 3005.58,
-        "unrealized": -128.1
+        "value": 2872.38,
+        "unrealized": -392.72
+      },
+      "MTA": {
+        "shares": 10323.629143841217,
+        "avg_cost": 2.44,
+        "current_price": 2.44,
+        "buy_date": "2026-12-16",
+        "value": 25189.66,
+        "unrealized": 0.0
       }
     },
     "all_trades": [
@@ -314,10 +340,10 @@
       },
       {
         "date": "2026-09-16",
-        "ticker": "ABG",
+        "ticker": "SBK",
         "action": "BUY",
-        "shares": 54.8737901211045,
-        "price": 220.11,
+        "shares": 38.54069990604778,
+        "price": 313.39,
         "gain": 0,
         "reason": "FMS: Going against consensus: buying underweight reits, bonds_proxy, defensives"
       },
@@ -325,7 +351,7 @@
         "date": "2026-10-21",
         "ticker": "SPG",
         "action": "BUY",
-        "shares": 1108.5891626080718,
+        "shares": 1097.7084686236476,
         "price": 16.68,
         "gain": 0,
         "reason": "FMS: Going against consensus: buying underweight cyclicals, reits, gold"
@@ -334,7 +360,7 @@
         "date": "2026-10-21",
         "ticker": "MTH",
         "action": "BUY",
-        "shares": 56.16330392551284,
+        "shares": 57.78115002695869,
         "price": 112.18,
         "gain": 0,
         "reason": "FMS: Going against consensus: buying underweight cyclicals, reits, gold"
@@ -352,7 +378,7 @@
         "date": "2026-11-18",
         "ticker": "WHL",
         "action": "BUY",
-        "shares": 686.1107320074595,
+        "shares": 682.3280225834716,
         "price": 34.74,
         "gain": 0,
         "reason": "FMS: Going against consensus: buying underweight cyclicals, energy, reits"
@@ -361,10 +387,19 @@
         "date": "2026-11-18",
         "ticker": "SOL",
         "action": "BUY",
-        "shares": 14.792720276828984,
+        "shares": 15.413053195018852,
         "price": 211.84,
         "gain": 0,
         "reason": "FMS: Going against consensus: buying underweight cyclicals, energy, reits"
+      },
+      {
+        "date": "2026-12-16",
+        "ticker": "MTA",
+        "action": "BUY",
+        "shares": 10323.629143841217,
+        "price": 2.44,
+        "gain": 0,
+        "reason": "FMS: Going against consensus: buying underweight energy, banks, utilities, cyclicals"
       }
     ]
   }
