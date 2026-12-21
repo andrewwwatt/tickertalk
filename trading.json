@@ -1,8 +1,8 @@
 {
  "period": {
   "start": "2026-07-31",
-  "end": "2026-12-18",
-  "days": 101,
+  "end": "2026-12-21",
+  "days": 102,
   "cash_dates": [
    "2026-08-03",
    "2026-09-01",
@@ -16,15 +16,15 @@
    "name": "Daily Trader",
    "news_sensitivity": "high",
    "total_in": 100000.0,
-   "final_cash": 4283.38,
-   "final_holdings_value": 96433.04,
-   "final_portfolio": 100716.41,
-   "return_pct": 0.7,
-   "realized": 2542.04,
-   "unrealized": 959.08,
-   "total_costs": 3373.0,
+   "final_cash": 2474.56,
+   "final_holdings_value": 99513.75,
+   "final_portfolio": 101988.31,
+   "return_pct": 2.0,
+   "realized": 3938.59,
+   "unrealized": 955.25,
+   "total_costs": 3493.82,
    "total_dividends": 588.29,
-   "num_trades": 126,
+   "num_trades": 130,
    "risk": "CAUTIOUS",
    "news": [
     "SA PPI inflation 3.8% \u2014 pipeline pressures easing",
@@ -430,11 +430,15 @@
     ],
     [
      "2026-12-17",
-     100716.41
+     100562.96
     ],
     [
      "2026-12-18",
-     100716.41
+     102006.78
+    ],
+    [
+     "2026-12-21",
+     101988.31
     ]
    ],
    "holdings": {
@@ -442,56 +446,56 @@
      "shares": 154.44,
      "cost": 16.1,
      "buy_date": "2026-08-24",
-     "current_price": 15.2,
+     "current_price": 15.62,
      "sector": "property"
     },
     "SUR": {
      "shares": 186.05,
      "cost": 42.3,
      "buy_date": "2026-10-02",
-     "current_price": 42.1,
+     "current_price": 42.0,
      "sector": "retail"
     },
     "GND": {
      "shares": 98.08,
      "cost": 27.64,
      "buy_date": "2026-10-12",
-     "current_price": 27.92,
+     "current_price": 29.5,
      "sector": "other"
     },
     "RES": {
      "shares": 64.48,
      "cost": 78.2,
      "buy_date": "2026-10-14",
-     "current_price": 73.5,
+     "current_price": 74.62,
      "sector": "property"
     },
     "SHP": {
      "shares": 4.34,
      "cost": 335.23,
      "buy_date": "2026-10-15",
-     "current_price": 356.1,
+     "current_price": 357.89,
      "sector": "retail"
     },
     "RBO": {
      "shares": 2081.27,
      "cost": 5.3,
      "buy_date": "2026-10-19",
-     "current_price": 5.55,
+     "current_price": 5.47,
      "sector": "retail"
     },
     "PIK": {
      "shares": 369.93,
      "cost": 25.3,
      "buy_date": "2026-11-05",
-     "current_price": 27.0,
+     "current_price": 26.86,
      "sector": "retail"
     },
     "TKG": {
      "shares": 46.07,
      "cost": 69.0,
      "buy_date": "2026-11-16",
-     "current_price": 72.21,
+     "current_price": 74.4,
      "sector": "telecoms"
     },
     "CPR": {
@@ -505,14 +509,14 @@
      "shares": 111.4,
      "cost": 41.92,
      "buy_date": "2026-11-17",
-     "current_price": 42.5,
+     "current_price": 43.15,
      "sector": "financial"
     },
     "NPN": {
      "shares": 4.38,
      "cost": 628.0,
      "buy_date": "2026-11-20",
-     "current_price": 680.0,
+     "current_price": 674.76,
      "sector": "tech"
     },
     "RDF": {
@@ -529,66 +533,67 @@
      "current_price": 2.0,
      "sector": "industrial"
     },
-    "BLU": {
-     "shares": 467.62,
-     "cost": 8.49,
-     "buy_date": "2026-12-03",
-     "current_price": 9.0,
-     "sector": "tech"
-    },
     "IMP": {
      "shares": 48.61,
      "cost": 188.14,
      "buy_date": "2026-12-04",
-     "current_price": 177.2,
+     "current_price": 180.78,
      "sector": "mining"
     },
     "TGA": {
      "shares": 28.25,
      "cost": 129.49,
      "buy_date": "2026-12-07",
-     "current_price": 134.82,
+     "current_price": 140.5,
      "sector": "mining"
     },
     "BTI": {
      "shares": 5.58,
      "cost": 1050.43,
      "buy_date": "2026-12-08",
-     "current_price": 1016.63,
+     "current_price": 1016.13,
      "sector": "retail"
-    },
-    "LSK": {
-     "shares": 91.06,
-     "cost": 64.49,
-     "buy_date": "2026-12-10",
-     "current_price": 69.0,
-     "sector": "tech"
     },
     "MTN": {
      "shares": 14.76,
      "cost": 236.93,
      "buy_date": "2026-12-11",
-     "current_price": 227.07,
+     "current_price": 222.46,
      "sector": "telecoms"
     },
     "NED": {
-     "shares": 25.19,
-     "cost": 253.84,
+     "shares": 25.36,
+     "cost": 252.1,
      "buy_date": "2026-12-17",
-     "current_price": 253.84,
+     "current_price": 258.74,
      "sector": "financial"
+    },
+    "OAO": {
+     "shares": 38472.62,
+     "cost": 0.24,
+     "buy_date": "2026-12-18",
+     "current_price": 0.24,
+     "sector": "energy"
+    },
+    "LSK": {
+     "shares": 49.24,
+     "cost": 75.0,
+     "buy_date": "2026-12-21",
+     "current_price": 75.0,
+     "sector": "tech"
     }
    },
    "sector_composition": {
     "property": 9.9,
-    "retail": 36.3,
-    "other": 2.7,
+    "retail": 35.6,
+    "other": 2.8,
     "telecoms": 6.6,
-    "mining": 13.5,
-    "financial": 11.0,
-    "tech": 13.4,
+    "mining": 13.6,
+    "financial": 11.1,
+    "tech": 6.5,
     "industrial": 2.3,
-    "cash": 4.3
+    "energy": 9.1,
+    "cash": 2.4
    },
    "all_trades": [
     {
@@ -1720,22 +1725,49 @@
      "date": "2026-12-17",
      "ticker": "NED",
      "action": "BUY",
-     "shares": 25.185561435604132,
-     "price": 253.84,
+     "shares": 25.35939276007042,
+     "price": 252.1,
+     "gain": 0,
+     "reason": "TT BULLISH, CAUTIOUS market"
+    },
+    {
+     "date": "2026-12-18",
+     "ticker": "BLU",
+     "action": "SELL",
+     "shares": 467.61970450757974,
+     "price": 9.43,
+     "gain": 439.56252223712454,
+     "reason": "Take profit +11%"
+    },
+    {
+     "date": "2026-12-18",
+     "ticker": "LSK",
+     "action": "SELL",
+     "shares": 91.05538864939606,
+     "price": 75.0,
+     "gain": 956.9921347051531,
+     "reason": "Take profit +16%"
+    },
+    {
+     "date": "2026-12-18",
+     "ticker": "OAO",
+     "action": "BUY",
+     "shares": 38472.61909284911,
+     "price": 0.24,
+     "gain": 0,
+     "reason": "TT BULLISH, CAUTIOUS market"
+    },
+    {
+     "date": "2026-12-21",
+     "ticker": "LSK",
+     "action": "BUY",
+     "shares": 49.244952438846866,
+     "price": 75.0,
      "gain": 0,
      "reason": "TT BULLISH, CAUTIOUS market"
     }
    ],
    "decisions": [
-    {
-     "date": "2026-12-10",
-     "risk": "CAUTIOUS",
-     "news": [],
-     "log": [
-      "\ud83d\udd34 SELL PMV \u2014 Take profit +15% (R+777)",
-      "\ud83d\udfe2 BUY LSK @ R64.49 \u2014 BULLISH, CAUTIOUS"
-     ]
-    },
     {
      "date": "2026-12-11",
      "risk": "CAUTIOUS",
@@ -1784,19 +1816,26 @@
      "news": [],
      "log": [
       "\ud83d\udd34 SELL OAO \u2014 Take profit +71% (R+3503)",
-      "\ud83d\udfe2 BUY NED @ R253.84 \u2014 BULLISH, CAUTIOUS"
+      "\ud83d\udfe2 BUY NED @ R252.10 \u2014 BULLISH, CAUTIOUS"
      ]
     },
     {
      "date": "2026-12-18",
      "risk": "CAUTIOUS",
-     "news": [
-      "SA PPI inflation 3.8% \u2014 pipeline pressures easing",
-      "Pick n Pay CEO \u2014 turnaround plan showing early results",
-      "Global markets cautious ahead of Jackson Hole"
-     ],
-     "log": [],
-     "no_trade": true
+     "news": [],
+     "log": [
+      "\ud83d\udd34 SELL BLU \u2014 Take profit +11% (R+440)",
+      "\ud83d\udd34 SELL LSK \u2014 Take profit +16% (R+957)",
+      "\ud83d\udfe2 BUY OAO @ R0.24 \u2014 BULLISH, CAUTIOUS"
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "risk": "CAUTIOUS",
+     "news": [],
+     "log": [
+      "\ud83d\udfe2 BUY LSK @ R75.00 \u2014 BULLISH, CAUTIOUS"
+     ]
     }
    ]
   },
@@ -1804,15 +1843,15 @@
    "name": "Weekly Trader",
    "news_sensitivity": "medium",
    "total_in": 100000.0,
-   "final_cash": 1756.88,
-   "final_holdings_value": 106143.9,
-   "final_portfolio": 107900.77,
-   "return_pct": 7.9,
-   "realized": 8347.18,
-   "unrealized": 2483.52,
-   "total_costs": 2929.93,
+   "final_cash": 7264.39,
+   "final_holdings_value": 103564.6,
+   "final_portfolio": 110828.99,
+   "return_pct": 10.8,
+   "realized": 15059.09,
+   "unrealized": -776.8,
+   "total_costs": 3453.29,
    "total_dividends": 0,
-   "num_trades": 60,
+   "num_trades": 64,
    "risk": "AGGRESSIVE",
    "news": [
     "Naspers discount narrowing is the single biggest value unlock on the JSE. Italtile confirms the construction recovery. Current account surplus is the cherry on top \u2014 SA's external position is solid."
@@ -2216,11 +2255,15 @@
     ],
     [
      "2026-12-17",
-     108049.81
+     107941.02
     ],
     [
      "2026-12-18",
-     107900.77
+     110828.99
+    ],
+    [
+     "2026-12-21",
+     110828.99
     ]
    ],
    "holdings": {
@@ -2228,22 +2271,15 @@
      "shares": 147.38,
      "cost": 15.6,
      "buy_date": "2026-09-11",
-     "current_price": 15.2,
+     "current_price": 15.62,
      "sector": "property"
     },
     "SUR": {
      "shares": 31.34,
      "cost": 41.5,
      "buy_date": "2026-10-16",
-     "current_price": 42.1,
+     "current_price": 42.0,
      "sector": "retail"
-    },
-    "TKG": {
-     "shares": 353.62,
-     "cost": 66.37,
-     "buy_date": "2026-11-20",
-     "current_price": 72.21,
-     "sector": "telecoms"
     },
     "CPR": {
      "shares": 20940.37,
@@ -2256,15 +2292,8 @@
      "shares": 60.2,
      "cost": 268.28,
      "buy_date": "2026-11-27",
-     "current_price": 253.84,
+     "current_price": 258.74,
      "sector": "financial"
-    },
-    "LSK": {
-     "shares": 387.23,
-     "cost": 65.0,
-     "buy_date": "2026-12-11",
-     "current_price": 69.0,
-     "sector": "tech"
     },
     "RDF": {
      "shares": 1168.01,
@@ -2274,22 +2303,34 @@
      "sector": "property"
     },
     "HLM": {
-     "shares": 7866.61,
+     "shares": 13825.16,
      "cost": 2.0,
      "buy_date": "2026-12-18",
      "current_price": 2.0,
      "sector": "industrial"
+    },
+    "BTI": {
+     "shares": 27.18,
+     "cost": 1016.13,
+     "buy_date": "2026-12-18",
+     "current_price": 1016.13,
+     "sector": "retail"
+    },
+    "PIK": {
+     "shares": 364.41,
+     "cost": 26.86,
+     "buy_date": "2026-12-18",
+     "current_price": 26.86,
+     "sector": "retail"
     }
    },
    "sector_composition": {
-    "property": 8.3,
-    "retail": 1.2,
-    "telecoms": 23.7,
-    "mining": 11.6,
-    "financial": 14.2,
-    "tech": 24.8,
-    "industrial": 14.6,
-    "cash": 1.6
+    "property": 8.2,
+    "retail": 34.9,
+    "mining": 11.3,
+    "financial": 14.1,
+    "industrial": 24.9,
+    "cash": 6.6
    },
    "all_trades": [
     {
@@ -2825,10 +2866,46 @@
     },
     {
      "date": "2026-12-18",
+     "ticker": "TKG",
+     "action": "SELL",
+     "shares": 353.6216879843144,
+     "price": 74.4,
+     "gain": 2839.5821545140425,
+     "reason": "Take profit +12%"
+    },
+    {
+     "date": "2026-12-18",
+     "ticker": "LSK",
+     "action": "SELL",
+     "shares": 387.2327719814731,
+     "price": 75.0,
+     "gain": 3872.32771981473,
+     "reason": "Take profit +15%"
+    },
+    {
+     "date": "2026-12-18",
      "ticker": "HLM",
      "action": "BUY",
-     "shares": 7866.60824293802,
+     "shares": 13825.157463581345,
      "price": 2.0,
+     "gain": 0,
+     "reason": "TT BULLISH, AGGRESSIVE market"
+    },
+    {
+     "date": "2026-12-18",
+     "ticker": "BTI",
+     "action": "BUY",
+     "shares": 27.17755010500483,
+     "price": 1016.13,
+     "gain": 0,
+     "reason": "TT BULLISH, AGGRESSIVE market"
+    },
+    {
+     "date": "2026-12-18",
+     "ticker": "PIK",
+     "action": "BUY",
+     "shares": 364.408382246089,
+     "price": 26.86,
      "gain": 0,
      "reason": "TT BULLISH, AGGRESSIVE market"
     }
@@ -2905,7 +2982,11 @@
      "news": [],
      "log": [
       "\ud83d\udd34 SELL OAO \u2014 Take profit +71% (R+5864)",
-      "\ud83d\udfe2 BUY HLM @ R2.00 \u2014 BULLISH, AGGRESSIVE"
+      "\ud83d\udd34 SELL TKG \u2014 Take profit +12% (R+2840)",
+      "\ud83d\udd34 SELL LSK \u2014 Take profit +15% (R+3872)",
+      "\ud83d\udfe2 BUY HLM @ R2.00 \u2014 BULLISH, AGGRESSIVE",
+      "\ud83d\udfe2 BUY BTI @ R1016.13 \u2014 BULLISH, AGGRESSIVE",
+      "\ud83d\udfe2 BUY PIK @ R26.86 \u2014 BULLISH, AGGRESSIVE"
      ]
     }
    ]
@@ -2915,11 +2996,11 @@
    "news_sensitivity": "low",
    "total_in": 100000.0,
    "final_cash": 1582.22,
-   "final_holdings_value": 93990.88,
-   "final_portfolio": 95573.1,
-   "return_pct": -4.4,
+   "final_holdings_value": 95747.52,
+   "final_portfolio": 97329.74,
+   "return_pct": -2.7,
    "realized": -5233.97,
-   "unrealized": 571.86,
+   "unrealized": 2328.5,
    "total_costs": 832.99,
    "total_dividends": 1068.2,
    "num_trades": 16,
@@ -3326,11 +3407,15 @@
     ],
     [
      "2026-12-17",
-     95573.1
+     95370.44
     ],
     [
      "2026-12-18",
-     95573.1
+     97329.74
+    ],
+    [
+     "2026-12-21",
+     97329.74
     ]
    ],
    "holdings": {
@@ -3345,28 +3430,28 @@
      "shares": 2003.6,
      "cost": 3.1,
      "buy_date": "2026-08-19",
-     "current_price": 3.0,
+     "current_price": 2.99,
      "sector": "industrial"
     },
     "SSS": {
      "shares": 382.93,
      "cost": 16.2,
      "buy_date": "2026-08-19",
-     "current_price": 15.2,
+     "current_price": 15.62,
      "sector": "property"
     },
     "NED": {
      "shares": 41.95,
      "cost": 295.85,
      "buy_date": "2026-09-16",
-     "current_price": 253.84,
+     "current_price": 258.74,
      "sector": "financial"
     },
     "TKG": {
      "shares": 355.19,
      "cost": 66.34,
      "buy_date": "2026-11-18",
-     "current_price": 72.21,
+     "current_price": 74.4,
      "sector": "telecoms"
     },
     "RDF": {
@@ -3380,24 +3465,24 @@
      "shares": 44.44,
      "cost": 143.0,
      "buy_date": "2026-11-18",
-     "current_price": 168.8,
+     "current_price": 164.5,
      "sector": "financial"
     },
     "LSK": {
      "shares": 137.25,
      "cost": 65.0,
      "buy_date": "2026-12-16",
-     "current_price": 69.0,
+     "current_price": 75.0,
      "sector": "tech"
     }
    },
    "sector_composition": {
-    "industrial": 12.8,
-    "property": 29.8,
-    "financial": 19.0,
-    "telecoms": 26.8,
-    "tech": 9.9,
-    "cash": 1.7
+    "industrial": 12.5,
+    "property": 29.4,
+    "financial": 18.7,
+    "telecoms": 27.2,
+    "tech": 10.6,
+    "cash": 1.6
    },
    "all_trades": [
     {
