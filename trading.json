@@ -1,8 +1,8 @@
 {
  "period": {
   "start": "2026-07-31",
-  "end": "2026-12-28",
-  "days": 107,
+  "end": "2026-12-29",
+  "days": 108,
   "cash_dates": [
    "2026-08-03",
    "2026-09-01",
@@ -458,6 +458,10 @@
     ],
     [
      "2026-12-28",
+     105648.03
+    ],
+    [
+     "2026-12-29",
      105648.03
     ]
    ],
@@ -1828,16 +1832,6 @@
    ],
    "decisions": [
     {
-     "date": "2026-12-18",
-     "risk": "CAUTIOUS",
-     "news": [],
-     "log": [
-      "\ud83d\udd34 SELL BLU \u2014 Take profit +11% (R+440)",
-      "\ud83d\udd34 SELL LSK \u2014 Take profit +16% (R+957)",
-      "\ud83d\udfe2 BUY OAO @ R0.24 \u2014 BULLISH, CAUTIOUS"
-     ]
-    },
-    {
      "date": "2026-12-21",
      "risk": "CAUTIOUS",
      "news": [],
@@ -1889,6 +1883,17 @@
     },
     {
      "date": "2026-12-28",
+     "risk": "CAUTIOUS",
+     "news": [
+      "SA PPI inflation 3.8% \u2014 pipeline pressures easing",
+      "Pick n Pay CEO \u2014 turnaround plan showing early results",
+      "Global markets cautious ahead of Jackson Hole"
+     ],
+     "log": [],
+     "no_trade": true
+    },
+    {
+     "date": "2026-12-29",
      "risk": "CAUTIOUS",
      "news": [
       "SA PPI inflation 3.8% \u2014 pipeline pressures easing",
@@ -2344,6 +2349,10 @@
     ],
     [
      "2026-12-28",
+     111726.36
+    ],
+    [
+     "2026-12-29",
      111726.36
     ]
    ],
@@ -3550,6 +3559,10 @@
     ],
     [
      "2026-12-28",
+     99316.79
+    ],
+    [
+     "2026-12-29",
      99316.79
     ]
    ],
