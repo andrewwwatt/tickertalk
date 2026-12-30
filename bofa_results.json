@@ -4,73 +4,73 @@
     "cash": 8431.42,
     "total_invested": 125000.0,
     "realized": -2071.81,
-    "unrealized": 2511.36,
+    "unrealized": 3449.6,
     "costs": 764.21,
-    "final_portfolio": 124675.34,
+    "final_portfolio": 125613.59,
     "holdings": {
       "AGL": {
         "shares": 7.129401314513312,
         "avg_cost": 872.29,
-        "current_price": 736.5,
+        "current_price": 727.86,
         "buy_date": "2026-08-19",
-        "value": 5250.8,
-        "unrealized": -968.1
+        "value": 5189.21,
+        "unrealized": -1029.7
       },
       "EXX": {
         "shares": 32.6886506793395,
         "avg_cost": 190.01,
-        "current_price": 193.96,
+        "current_price": 199.17,
         "buy_date": "2026-08-19",
-        "value": 6340.29,
-        "unrealized": 129.12
+        "value": 6510.6,
+        "unrealized": 299.43
       },
       "NED": {
         "shares": 42.04657093547124,
         "avg_cost": 295.85,
-        "current_price": 260.66,
+        "current_price": 263.0,
         "buy_date": "2026-09-16",
-        "value": 10959.86,
-        "unrealized": -1479.62
+        "value": 11058.25,
+        "unrealized": -1381.23
       },
       "NPN": {
         "shares": 27.46368074025954,
         "avg_cost": 682.26,
-        "current_price": 712.94,
+        "current_price": 714.0,
         "buy_date": "2026-10-21",
-        "value": 19579.96,
-        "unrealized": 842.59
+        "value": 19609.07,
+        "unrealized": 871.7
       },
       "PRX": {
         "shares": 9.534324165066447,
         "avg_cost": 635.0,
-        "current_price": 642.97,
+        "current_price": 648.31,
         "buy_date": "2026-10-21",
-        "value": 6130.28,
-        "unrealized": 75.99
+        "value": 6181.2,
+        "unrealized": 126.9
       },
       "DSY": {
         "shares": 87.72951053929192,
         "avg_cost": 268.6,
-        "current_price": 299.1,
+        "current_price": 303.46,
         "buy_date": "2026-11-18",
-        "value": 26239.9,
-        "unrealized": 2675.75
+        "value": 26622.4,
+        "unrealized": 3058.25
       },
       "NTC": {
         "shares": 551.308417547223,
         "avg_cost": 18.82,
-        "current_price": 19.28,
+        "current_price": 19.55,
         "buy_date": "2026-11-18",
-        "value": 10629.23,
-        "unrealized": 253.6
+        "value": 10778.08,
+        "unrealized": 402.46
       },
       "LHC": {
         "shares": 2395.196366172179,
         "avg_cost": 12.58,
-        "current_price": 12.99,
+        "current_price": 13.04,
         "buy_date": "2026-12-16",
-        "value": 31113.6,
-        "unrealized": 982.03
+        "value": 31233.36,
+        "unrealized": 1101.79
       }
     },
     "all_trades": [
@@ -207,89 +207,89 @@
     "cash": 4467.46,
     "total_invested": 125000.0,
     "realized": -8.03,
-    "unrealized": -4461.79,
+    "unrealized": -4166.97,
     "costs": 624.57,
-    "final_portfolio": 119905.62,
+    "final_portfolio": 120200.43,
     "holdings": {
       "RDF": {
         "shares": 998.219176988253,
         "avg_cost": 6.23,
-        "current_price": 5.85,
+        "current_price": 5.95,
         "buy_date": "2026-08-19",
-        "value": 5839.58,
-        "unrealized": -379.32
+        "value": 5939.4,
+        "unrealized": -279.5
       },
       "HYP": {
         "shares": 105.77606463864609,
         "avg_cost": 58.72,
-        "current_price": 55.8,
+        "current_price": 56.86,
         "buy_date": "2026-08-19",
-        "value": 5902.3,
-        "unrealized": -308.87
+        "value": 6014.43,
+        "unrealized": -196.74
       },
       "GRT": {
         "shares": 361.50612931929675,
         "avg_cost": 17.16,
-        "current_price": 15.88,
+        "current_price": 16.23,
         "buy_date": "2026-08-19",
-        "value": 5740.72,
-        "unrealized": -462.73
+        "value": 5867.24,
+        "unrealized": -336.2
       },
       "NED": {
         "shares": 41.36437537418841,
         "avg_cost": 295.85,
-        "current_price": 260.66,
+        "current_price": 263.0,
         "buy_date": "2026-09-16",
-        "value": 10782.04,
-        "unrealized": -1455.61
+        "value": 10878.83,
+        "unrealized": -1358.82
       },
       "SBK": {
         "shares": 38.54069990604778,
         "avg_cost": 313.39,
-        "current_price": 286.12,
+        "current_price": 291.52,
         "buy_date": "2026-09-16",
-        "value": 11027.27,
-        "unrealized": -1051.0
+        "value": 11235.38,
+        "unrealized": -842.89
       },
       "SPG": {
         "shares": 1097.7084686236476,
         "avg_cost": 16.68,
-        "current_price": 16.22,
+        "current_price": 16.16,
         "buy_date": "2026-10-21",
-        "value": 17804.83,
-        "unrealized": -504.95
+        "value": 17738.97,
+        "unrealized": -570.81
       },
       "MTH": {
         "shares": 57.78115002695869,
         "avg_cost": 112.18,
-        "current_price": 111.0,
+        "current_price": 110.28,
         "buy_date": "2026-10-21",
-        "value": 6413.71,
-        "unrealized": -68.18
+        "value": 6372.11,
+        "unrealized": -109.78
       },
       "WHL": {
         "shares": 682.3280225834716,
         "avg_cost": 34.74,
-        "current_price": 36.3,
+        "current_price": 36.03,
         "buy_date": "2026-11-18",
-        "value": 24768.51,
-        "unrealized": 1064.43
+        "value": 24584.28,
+        "unrealized": 880.2
       },
       "SOL": {
         "shares": 15.413053195018852,
         "avg_cost": 211.84,
-        "current_price": 195.88,
+        "current_price": 199.0,
         "buy_date": "2026-11-18",
-        "value": 3019.11,
-        "unrealized": -245.99
+        "value": 3067.2,
+        "unrealized": -197.9
       },
       "MTA": {
         "shares": 10495.689629571903,
         "avg_cost": 2.4,
-        "current_price": 2.3,
+        "current_price": 2.29,
         "buy_date": "2026-12-16",
-        "value": 24140.09,
-        "unrealized": -1049.57
+        "value": 24035.13,
+        "unrealized": -1154.53
       }
     },
     "all_trades": [
